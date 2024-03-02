@@ -13,4 +13,4 @@ X1Plus is an open source custom firmware distribution for the Bambu Lab X1 serie
 
 **X1Plus is not affiliated with or supported by Bambu Lab, and none of the X1Plus team works for or represents Bambu Lab.**
 
-Ready to get started?  Check out the [installation guide](Installation_guide) or [user manual](User_manual)!
+Ready to get started?  Check out the [installation guide](Installation-Guide) or [user manual](User-Manual)!
