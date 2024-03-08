@@ -1,4 +1,4 @@
-X1Plus User Guide
+X1Plus User Manual
 
 Your new community enhanced experience for X1 and X1C printers
 
