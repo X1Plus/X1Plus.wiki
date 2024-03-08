@@ -38,7 +38,7 @@ Hopefully this helps you decide if you want to install X1Plus, or not. If this s
 
 ### Find your LAN access code.
 
-* On your printer this can be found in Settings (<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/cce838a7-c4f7-4755-ae6c-ae82a952471d" width=18>) -> General
+* On your printer this can be found in Settings (<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/cce838a7-c4f7-4755-ae6c-ae82a952471d" width=18>) -> General . You will need to temporarily switch to LAN Only mode for this key to be revealed.
 
 
 ### Run the host side installer on your PC
