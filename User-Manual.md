@@ -87,15 +87,19 @@ Changes to the defined actions take effect immediately
 
 # Personalization
 
-You may personalize various images in the UI by placing files on the SD card:
+## Home Screen & Printing Screen images:
+You may personalize both the home screen and printing progress screen by uploading your own imagery to the following locations:
 
-Home screen image:
+Home screen image storage image:
 /x1plus/printers/\<serialnumber>/images/home.png
 
-Image displayed on the right side of the printing progress screen:
+Priting progress screen image:
 /x1plus/printers/\<serialnumber>/images/printing.png
 
 Images with a transparent background are recommended.
+
+## Lock Screen
+You can also add text and imagery to the X1Plus lock screen, see [*Screen Lock*](https://github.com/Bambu-Research-Group/X1Plus/wiki/User-Manual#screen-lock)
 
 # Advanced Features
 ## eMMC backup
@@ -105,6 +109,11 @@ You can backup the contents of your emmc to SD card by placing an empty file wit
 VNC control of your printer permits remote control of functions that are only accessible via the printer's screen. You can also take screenshots of UI elements or faults using this method.
 SSH login to the printer and run the script 
 ` /usr/bin/start_bbl_screen_vnc.sh ` and you can connect to the printer with a VNC client on the default port 5900. Screen responsiveness will be relatively slow due to the slow wifi speed, although this is still improved compared to stock firmware.
+
+##Custom NTP Time Server
+X1Plus will accept and use NTP time servers provided to it via DHCP option 42.
+You can use the command `ntpq -p` from the terminal to confirm that this is working.
+Correct time is not critically important on the X1 series of printers, but without it, anything that gives a time (eg. calibration results) may not display correctly. A local NTP server can enable correct time without giving the printer access to the internet.
 
 
 ## Bootloader Menu
