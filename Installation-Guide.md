@@ -23,36 +23,30 @@ X1Plus modifies the manufacturer firmware through an overlay process. X1Plus fir
 
 As new versions of the official firmware are released, it may take some time for developers to modify X1Plus to support the new official firmware. New features that are released by the manufacturer could take some time to get transferred to X1Plus.
 
-As the X1Plus firmware is installed on a Micro SD card, you should not remove this card while the printer is switched on. You can still use the card for file storage, but these files either need to managed via the printer/FTP, or externally while the printer is switched off.
+As the X1Plus firmware is installed on the micro SD card, you should not remove this card while the printer is switched on. You can still use the card for file storage, but these files either need to managed via the printer/FTP, or externally while the printer is switched off.
 If you normally use your printer by removing the Micro SD card to transfer files, you will need to change your workflow while using X1Plus.
 
 Hopefully this helps you decide if you want to install X1Plus, or not. If this still sounds good to you, then proceed to the prerequisites below!
 
-## Prerequisites
 
+## Installation Process:
+### Prerequisites
 * An X1 or X1C printer that's connected to the internet.
 * A Custom Firmware Plan "Rootable" firmware as provided by Bambu Lab (https://bambulab.com/third-party-firmware/plan)
 * Micro SD Card (FAT32 formatted). 16GB or larger is recommended.
 * X1Plus Installer (Windows, Mac, Linux)
 
-There are two ways to install X1Plus on your X1 or X1C printer. The first method is for printers which do not already have X1Plus installed, use the "New Install Steps" below. The second method is for printers which already have X1Plus installed, which use the "Upgrade Steps" below.
+### Find your LAN access code.
 
-## New Install Steps
-
-The following steps are for installing X1Plus on a printer that does not already have X1Plus installed.
-
-#### Find your LAN access code.
-
-* On your printer this can be found in the section of the printer UI that has the following icon:
-
-  ![image (5).png](.attachments.90533/image%20%285%29.png)
+* On your printer this can be found in Settings (<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/cce838a7-c4f7-4755-ae6c-ae82a952471d" width=18>) -> General
 
 
-#### Run the host side installer on your PC
+### Run the host side installer on your PC
 
 * Discover Printer and enter your LAN access code.
 
-  ![image (18).png](.attachments.90533/image%20%2818%29.png)
+![image](https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/b9dffacd-4d43-4d1c-b721-9dafc9ae1974)
+
 
 * Check the "I know installing custom firmware is risky" checkbox.
 * Click the Install button. The firmware install process will start up and you will need to continue the process from your printer's control panel.
