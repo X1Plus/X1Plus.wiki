@@ -5,7 +5,7 @@ An excellent question! What indeed are the benefits, risks, and potential drawba
 
 Simply put, X1Plus is similar to jailbreaking your smartphone. It allows end users to modify the firmware to "sideload" new features and functionality that the original manufacturer has not implemented. You will have enhanced access and control over what your printer does and enhanced visibility into its internal operations.
 
-Currently X1Plus offers new bed leveling and tramming functionality, visualization of the mechanical resonance of your printer from input shaping tuning, and statistical data on filament consumption. These are quality of life enhancements that give you better control over tuning the performance of your printer.
+Currently, X1Plus offers new bed leveling, tramming functionality and visualization of the mechanical resonance of your printer from input shaping tuning, and statistical data on filament consumption. These are quality of life enhancements that give you better control over tuning the performance of your printer.
 
 Eventually we are planning to add additional features such as wired ethernet support, views from the toolhead camera, and much more. With an open firmware, printer features can be more directly driven by the needs and desires of the community, and you yourself can also write the features you wish to see.
 
