@@ -30,9 +30,8 @@ Hopefully this helps you decide if you want to install X1Plus, or not. If this s
 
 ## Prerequisites
 
-* An X1 or X1C printer with firmware 1.7.0.0 or older. Our installer does not currently work with firmware 1.7.1.0 or newer.
-* You can use Bambu Handy to downgrade to 1.7.0 if needed, using the instructions here:  
-  <https://www.youtube.com/watch?v=YZYEJTTTgzg>
+* An X1 or X1C printer that's connected to the internet.
+* A Custom Firmware Plan "Rootable" firmware as provided by Bambu Lab (https://bambulab.com/third-party-firmware/plan)
 * Micro SD Card (FAT32 formatted). 16GB or larger is recommended.
 * X1Plus Installer (Windows, Mac, Linux)
 
