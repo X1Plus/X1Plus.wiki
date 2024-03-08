@@ -21,7 +21,7 @@ As anyone used to using Raspberry Pis knows, micro SD cards are not always parti
 
 # OEM Features and OEM User Guide
 Due to minor changes to OEM features, our documentation here may overlap or vary slightly from Bambu's OEM documentation, but for reference that's available [here](https://wiki.bambulab.com/en/x1/manual).
-We would recommend still reading the guides and documentation from Bambu Lab even if you plan to run CFW full time.
+We would recommend still reading the guides and documentation from Bambu Lab even if you plan to run CFW full time. Features which do not really differ from OEM firmware are not mentioned in this guide.
 
 # X1Plus Features
 ## Settings - General
