@@ -90,10 +90,10 @@ Changes to the defined actions take effect immediately
 You may personalize various images in the UI by placing files on the SD card:
 
 Home screen image:
-/x1plus/printers/<serialnumber>/images/home.png
+/x1plus/printers/\<serialnumber>/images/home.png
 
 Image displayed on the right side of the printing progress screen:
-/x1plus/printers/<serialnumber>/images/printing.png
+/x1plus/printers/\<serialnumber>/images/printing.png
 
 Images with a transparent background are recommended.
 
