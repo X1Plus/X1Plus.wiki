@@ -110,16 +110,16 @@ SSH login to the printer and run the script /usr/bin/start_bbl_screen_vnc.sh and
 
 ## Bootloader Menu
 - Start X1Plus from SD card
-  -Loads the X1Plus you have installed on the currently inserted SD card
+  - Loads the X1Plus you have installed on the currently inserted SD card
 - Start X1Plus installer
-  -The preferred method for upgrading your X1Plus installations. Place the latest .x1p file in the root of the SD card and use this option.
+  - The preferred method for upgrading your X1Plus installations. Place the latest .x1p file in the root of the SD card and use this option.
 - Reset X1Plus Settings
-  -Resets X1Plus-specific configuration settings to default. For example resets the screen lock PIN.
+  - Resets X1Plus-specific configuration settings to default. For example resets the screen lock PIN.
 - Emergency Recovery Console
-  -Starts up a number of features (ssh, serial console, etc) intended to allow troubleshooting and repair of a broken X1Plus bootloader. EXTREMELY DANGEROUS! It is very easy to permanently brick your printer using the recovery console.
+  - Starts up a number of features (ssh, serial console, etc) intended to allow troubleshooting and repair of a broken X1Plus bootloader. EXTREMELY DANGEROUS! It is very easy to permanently brick your printer using the recovery console.
 - Start built-in firmware with updater disabled
-  -If you absolutely need to boot into the OEM firmware, this option will try to disable the OEM update function to prevent inadvertently erasing the bootloader and losing your ability to run or install X1Plus. Still, tread with extreme caution when running the OEM firmware, operating in LAN mode and avoiding use of Bambu Handy is still highly recommended.
+  - If you absolutely need to boot into the OEM firmware, this option will try to disable the OEM update function to prevent inadvertently erasing the bootloader and losing your ability to run or install X1Plus. Still, tread with extreme caution when running the OEM firmware, operating in LAN mode and avoiding use of Bambu Handy is still highly recommended.
 - Start built-in firmware unmodified
-  -Extremely dangerous if you intend to retain your ability to run or install X1Plus. Not recommended.
+  - Extremely dangerous if you intend to retain your ability to run or install X1Plus. Not recommended.
 
 
