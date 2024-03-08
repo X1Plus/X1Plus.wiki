@@ -110,7 +110,7 @@ VNC control of your printer permits remote control of functions that are only ac
 SSH login to the printer and run the script 
 ` /usr/bin/start_bbl_screen_vnc.sh ` and you can connect to the printer with a VNC client on the default port 5900. Screen responsiveness will be relatively slow due to the slow wifi speed, although this is still improved compared to stock firmware.
 
-##Custom NTP Time Server
+## Custom NTP Time Server
 X1Plus will accept and use NTP time servers provided to it via DHCP option 42.
 You can use the command `ntpq -p` from the terminal to confirm that this is working.
 Correct time is not critically important on the X1 series of printers, but without it, anything that gives a time (eg. calibration results) may not display correctly. A local NTP server can enable correct time without giving the printer access to the internet.
