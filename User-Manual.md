@@ -103,7 +103,8 @@ You can backup the contents of your emmc to SD card by placing an empty file wit
 
 ## VNC control
 VNC control of your printer permits remote control of functions that are only accessible via the printer's screen. You can also take screenshots of UI elements or faults using this method.
-SSH login to the printer and run the script /usr/bin/start_bbl_screen_vnc.sh and you can connect to the printer with a VNC client on the default port 5900. Screen responsiveness will be relatively slow due to the slow wifi speed, although this is still improved compared to stock firmware.
+SSH login to the printer and run the script 
+` /usr/bin/start_bbl_screen_vnc.sh ` and you can connect to the printer with a VNC client on the default port 5900. Screen responsiveness will be relatively slow due to the slow wifi speed, although this is still improved compared to stock firmware.
 
 
 ## Bootloader Menu
