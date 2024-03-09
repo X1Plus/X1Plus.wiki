@@ -2,7 +2,7 @@
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/d536c553-18dc-4e8c-828a-513ca0bfcd12" width=80%>
 
-# What is X1Plus?
+## What is X1Plus?
 
 X1Plus is an open source custom firmware distribution for the Bambu Lab X1 series of printers, offering enhancements like:
 * Custom splash screen graphics
