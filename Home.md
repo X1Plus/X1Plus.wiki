@@ -38,6 +38,7 @@ Printers running custom firmware may also not be eligible for support from the m
 ## How X1Plus works
 
 X1Plus is based on Bambu Lab's stock firmware and runs on the AP board. Due to the hardware architecture of Bambu Lab printers, none of the work done on X1Plus so far relates to aspects of controlling the motion system, as this is handled by a separate microcontroller on the MC (motion controller) board.
+Think of X1Plus more like Octoprint, than Klipper or Marlin. In the future X1Plus may also make modifications to the printer's motion control programming, but at present this is out-of-scope of the project.
 
 X1Plus modifies the manufacturer firmware primarily through an overlay process. To limit potential issues, and ensure as much of a light-touch approach as possible, the X1Plus firmware is installed on a micro SD card.
 The printer then boots from this card instead of booting from its internal eMMC flash memory.
