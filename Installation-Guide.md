@@ -60,12 +60,10 @@ Eventually the installer should complete and you can power cycle your printer to
 
 ![image (16).png](.attachments.90533/image%20%2816%29.png)
 
-After power cycling you should see the following bootloader screen. At this point you can decide to Boot the X1Plus firmware from the SD card or you can choose to boot into the built-in OEM OS. "Run installer" is used for Upgrading X1Plus on a printer that already has X1Plus installed, see "Upgrade Steps" below for details on that process.
+After power cycling you should see the following bootloader screen. At this point you can decide to Boot the X1Plus firmware from the SD card or check out the [advanced bootloader menu](/Bambu-Research-Group/X1Plus/wiki/User-Manual#bootloader-menu).
 
 ![image (6).png](.attachments.90533/image%20%286%29.png)
 
-* NOTE: If you select "Boot into built-in OS" there is a risk that you can lose your X1Plus install. This may happen if a forced OS update is pushed to your printer, which could cause X1Plus to stop working.
-* Always retain at least one SD card with a working X1Plus version on it. Installs of new versions should be done on a different SD card until you verify that the new version works.
 
 If your installation is successful, the bootloader should eventually load X1Plus. Enjoy your enhanced printer firmware!
 
@@ -73,11 +71,7 @@ If your installation is successful, the bootloader should eventually load X1Plus
 
 ## Upgrade Steps
 
-The following steps are for printers ***which already have X1Plus installed***. You will use these steps to install the latest X1Plus firmware onto a newly formatted SD card.
-
-Download x1p file and place it on a newly formatted (FAT32) SD card.
-
-Powercycle your printer, and when the boot menu comes up, select "Run Installer".
+See the [User Manual](/Bambu-Research-Group/X1Plus/wiki/User-Manual)
 
 ## Known issues
 
