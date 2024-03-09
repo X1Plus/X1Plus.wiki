@@ -31,7 +31,6 @@ If you're still unsure, Michael from Teaching Tech has a good overview on the be
 ## Risks
 
 The risks of the installation of X1Plus are similar to jailbreaking your smartphone. It is fundamentally possible to "brick" your printer, where it ends up in a difficult to recover state. Almost all failure states are technically possible to recover from, but some are considerably more difficult than others. In the event of your AP board ending up in a state that you are not capable of recovering from, it may not be possible to purchase a replacement AP board from Bambu Lab. The X1Plus team will endeavour to assist with recovery in such a situation, but success cannot be guaranteed.
-
 No printers in testing have ended up in an unrecoverable or "bricked" state, but the risk still exists.
 
 Printers running custom firmware may also not be eligible for support from the manufacturer or retailer. If you encounter a problem with your printer and need support, the manufacturer or retailer may decline to provide it if you are running X1Plus.
