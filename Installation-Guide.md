@@ -2,17 +2,17 @@
 
 ## Installation Process:
 ### Prerequisites
-* An X1 or X1C printer that's connected to the internet.
-* A Custom Firmware Plan "Rootable" firmware as provided by Bambu Lab (https://bambulab.com/third-party-firmware/plan)
-* Micro SD Card (FAT32 formatted). 16GB or larger is recommended.
-* X1Plus Installer (Windows, Mac, Linux)
+* An X1 or X1C printer (X1E is not currently supported) that's connected to the internet.
+* Amn installed Custom Firmware Plan "Rootable" firmware [as provided by Bambu Lab](https://bambulab.com/third-party-firmware/plan)
+* Micro SD Card (FAT32 formatted). 16GB or larger is recommended. High Endurance or Industrial cards are recommended.
+* The X1Plus Installer (Windows, Mac, Linux)
 
-### Find your LAN access code.
+### Find your LAN access code
 
 * On your printer this can be found in Settings (<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/cce838a7-c4f7-4755-ae6c-ae82a952471d" width=18>) -> General . You will need to temporarily switch to LAN Only mode for this key to be revealed.
 
 
-### Run the host side installer on your PC
+### Run the Host-Side X1Plus Installer
 
 * Discover Printer and enter your LAN access code.
 
@@ -25,7 +25,7 @@
   ![image (2).png](.attachments.90533/image%20%282%29.png)
 
 
-#### Run Printer Installer
+### Run the On-printer Installer
 
 * After a minute or two the installer should start up on your printer.
 * You may see the following screens pop up as the installer starts up, this is completely normal:
