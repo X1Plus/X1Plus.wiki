@@ -85,9 +85,9 @@ You can define actions for short press (less than 2 seconds) and long press (mor
 Changes to the defined actions take effect immediately
 
 
-# Personalization
+## Personalization
 
-## Home Screen & Printing Screen images:
+### Home Screen & Printing Screen images:
 You may personalize both the home screen and printing progress screen by uploading your own imagery to the following locations:
 
 Home screen image storage image:
@@ -98,7 +98,7 @@ Priting progress screen image:
 
 Images with a transparent background are recommended.
 
-## Lock Screen
+### Lock Screen
 You can also add text and imagery to the X1Plus lock screen, see [*Screen Lock*](https://github.com/Bambu-Research-Group/X1Plus/wiki/User-Manual#screen-lock)
 
 # Advanced Features
