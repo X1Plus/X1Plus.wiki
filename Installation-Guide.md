@@ -3,7 +3,7 @@
 ## Installation Process:
 ### Prerequisites
 * An X1 or X1C printer (X1E is not currently supported) that's connected to the internet.
-* Amn installed Custom Firmware Plan "Rootable" firmware [as provided by Bambu Lab](https://bambulab.com/third-party-firmware/plan)
+* An installed Custom Firmware Plan "Rootable" firmware [as provided by Bambu Lab](https://bambulab.com/third-party-firmware/plan)
 * Micro SD Card (FAT32 formatted). 16GB or larger is recommended. High Endurance or Industrial cards are recommended.
 * The X1Plus Installer (Windows, Mac, Linux)
 
