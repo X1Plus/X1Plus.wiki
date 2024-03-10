@@ -84,8 +84,7 @@ The Vibration Compensation (also known as input shaper) is used to identify reso
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/2bab5c48-c819-4cf1-a5e6-1fe5b81dbba4" width=60%>
 
-<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/0ac4f247-9aab-4186-9104-d6de4e2534ca" width=60%>
-
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/9adca155-c337-465d-8bff-abb663eb1784" width=60%>
 
 ### On-Screen Console
 This is a built-in terminal providing root shell access to the printer via on-screen keyboard, as well as a console for sending live G-Code commands.
