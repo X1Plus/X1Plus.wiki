@@ -92,8 +92,7 @@ As all shell commands are sent as root, it's quite easy to cause irrecoverable d
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/d9959ae8-feed-4201-b843-177dcf95976f" width=60%>
 
-<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/17fe458b-8554-4871-b2c0-1451c700a3b5" width=60%>
-
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/1f45797a-5b56-44e7-a3cb-044fc2b2a612" width=60%>
 
 
 ## Tools -> Hardware
