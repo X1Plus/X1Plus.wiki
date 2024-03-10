@@ -61,6 +61,8 @@ The screen lock provides a low-security anti-tamper option for curious hands, pu
 - In here you can see various statistics for your printer and AMS units (if attached). This data can be helpful when determining when to replace the consumables within your AMS.
 - You can also tell your printer that you've lubricated your lead screws (even if you haven't and you're called Joel)
 
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/77ed4ca1-2b79-4485-be08-4156a82ef288" width=60%>
+
 ## Settings - Tools
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/5522d8eb-efe9-4f2d-a043-3f5964dcaaa8" width=60%>
 
