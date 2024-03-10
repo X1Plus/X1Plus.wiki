@@ -42,7 +42,7 @@ This is used to toggle the SSH server as well as rotate the SSH password. The 	u
 ### Firmware Version
 In this screen you can see all of the firmware versions for individual components of the machine as well as the corresponding hardware revisions.
 
-<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/dba541be-c698-4419-822f-cff75f33d6be" width=60%>
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/53cd32f8-6164-43a9-a113-1288664ec6ea" width=60%>
 
 ### Screen Lock
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/8d9563e6-6983-49a9-b078-eeb16ca2638c" width=60%>
