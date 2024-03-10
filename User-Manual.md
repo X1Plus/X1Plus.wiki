@@ -76,7 +76,7 @@ If this routine shows that your bed is out of tram, you can run the guided tramm
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/5830a98d-cbce-4a5d-ba51-71ef0ba7f608" width=60%>
 
 
-<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/2f35949c-7116-4227-be42-68819dc793eb" width=60%>
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/89da33a5-20be-4f35-9445-8dd1abfd126d" width=60%>
 
 
 ### Vibration Compensation
