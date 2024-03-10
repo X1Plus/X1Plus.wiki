@@ -78,6 +78,11 @@ If this routine shows that your bed is out of tram, you can run the guided tramm
 ### Vibration Compensation
 The Vibration Compensation (also known as input shaper) is used to identify resonant frequencies in the printer’s motion system and apply a shaped output of the printers movements in order to reduce ‘ghosting’ on prints. Calibration is done automatically and the data is exported and viewed as a graph. Major shifts in resonant frequencies without relocation can indicate that your printer requires maintenance. The compensation routine within the custom firmware uses a slightly altered frequency range vs stock firmware because this altered range appears to result in a greater calibration success rate.
 
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/c1401248-2a83-49a2-a320-882773939f32" width=60%>
+
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/0ac4f247-9aab-4186-9104-d6de4e2534ca" width=60%>
+
+
 ### On-Screen Console
 This is a built-in terminal providing root shell access to the printer via on-screen keyboard, as well as a console for sending live G-Code commands.
 As all shell commands are sent as root, it's quite easy to cause irrecoverable damage to the printer firmware, so be very careful.
