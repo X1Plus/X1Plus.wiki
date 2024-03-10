@@ -43,7 +43,7 @@ On this page, there are a number of quality of life improvements made to the OEM
 This is used to toggle the SSH server as well as rotate the SSH password. The 	user for SSH is ‘root’. The SSH server is disabled by default.
 
 ### Firmware Version
-In this screen you can see all of the firmware versions for individual components of the machine as well as the corresponding hardware revisions.
+In this screen you can see all of the firmware versions for individual components of the machine. You can tap on each item for more information and to see the hardware revision for that component (if applicable).
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/53cd32f8-6164-43a9-a113-1288664ec6ea" width=60%>
 
