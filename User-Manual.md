@@ -87,6 +87,10 @@ The Vibration Compensation (also known as input shaper) is used to identify reso
 This is a built-in terminal providing root shell access to the printer via on-screen keyboard, as well as a console for sending live G-Code commands.
 As all shell commands are sent as root, it's quite easy to cause irrecoverable damage to the printer firmware, so be very careful.
 
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/f82dff69-c617-4ee0-ba93-1c434ed42638" width=60%>
+
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/17fe458b-8554-4871-b2c0-1451c700a3b5" width=60%>
+
 
 
 ## Tools -> Hardware
