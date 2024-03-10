@@ -1,5 +1,8 @@
 Your new community enhanced experience for X1 and X1C printers
 
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/a9165ae5-4e8b-4ee2-8bcc-b02ee74d3ed9" width=60%>
+
+
 # Important Information
 ## Upgrading X1Plus
 Following initial install of X1Plus, if you wish to continue to use custom firmware, never use the OEM firmware or Bambu Handy to upgrade or downgrade your firmware.
