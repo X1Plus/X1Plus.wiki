@@ -73,6 +73,15 @@ If your installation is successful, the bootloader should eventually load X1Plus
 
 See the [User Manual](/Bambu-Research-Group/X1Plus/wiki/User-Manual)
 
-## Known issues
+## Known issues / Troubleshooting
 
-If you launch the installer with a slicer running, you will get an error.
+* If you launch the installer with a slicer running, you will get an error.
+
+- Incorrect firmware version. The X1Plus installer only supports Firmware R (Third Party Firmware Plan / Rootable) firmware. [Please enroll your printer and install a compatible firmware version](https://bambulab.com/third-party-firmware/plan).<br />
+  <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/0b2d20ca-2bb3-4774-9060-03b0efc2f7ee" width=40%>
+
+
+
+* X1Plus is already installed. If you are looking to update X1Plus, please follow [this information](/Bambu-Research-Group/X1Plus/wiki/User-Manual#upgrading-x1plus).<br />
+  <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/e6d6984d-7b21-42fe-a8fe-12269d003fa0" width=40%>
+
