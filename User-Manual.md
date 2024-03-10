@@ -82,7 +82,7 @@ If this routine shows that your bed is out of tram, you can run the guided tramm
 ### Vibration Compensation
 The Vibration Compensation (also known as input shaper) is used to identify resonant frequencies in the printer’s motion system and apply a shaped output of the printers movements in order to reduce ‘ghosting’ on prints. Calibration is done automatically and the data is exported and viewed as a graph. Major shifts in resonant frequencies without relocation can indicate that your printer requires maintenance. The compensation routine within the custom firmware uses a slightly altered frequency range vs stock firmware because this altered range appears to result in a greater calibration success rate.
 
-<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/c1401248-2a83-49a2-a320-882773939f32" width=60%>
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/2bab5c48-c819-4cf1-a5e6-1fe5b81dbba4" width=60%>
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/0ac4f247-9aab-4186-9104-d6de4e2534ca" width=60%>
 
