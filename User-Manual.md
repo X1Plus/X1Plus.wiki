@@ -133,7 +133,7 @@ VNC control of your printer permits remote control of functions that are only ac
 SSH login to the printer and run the script 
 ` /usr/bin/start_bbl_screen_vnc.sh ` and you can connect to the printer with a VNC client on the default port 5900. Screen responsiveness will be relatively slow due to the slow wifi speed, although this is still improved compared to stock firmware.
 
-<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/e38f1e96-f5e3-4a6f-873f-64230c7f520f" width=60%>
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/08239947-6ee3-413d-a6ac-6ae1331791c2" width=60%>
 
 
 ## Custom NTP Time Server
