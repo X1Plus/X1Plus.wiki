@@ -138,6 +138,8 @@ X1Plus will accept and use NTP time servers provided to it via DHCP option 42.
 You can use the command `ntpq -p` from the terminal to confirm that this is working.
 Correct time is not critically important on the X1 series of printers, but without it, anything that gives a time (eg. calibration results) may not display correctly. A local NTP server can enable correct time without giving the printer access to the internet.
 
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/db2b44bb-21aa-42ec-8cab-ccccf1e97c59" width=60%>
+
 
 ## Bootloader Menu
 - Start X1Plus from SD card
