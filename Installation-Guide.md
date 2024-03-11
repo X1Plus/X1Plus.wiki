@@ -20,10 +20,13 @@
 
 
 * Check the "I know installing custom firmware is risky" checkbox.
-* Click the Install button. The firmware install process will start up and you will need to continue the process from your printer's control panel.
+* Click the Install button. The firmware install process will start up:
 
-  ![image (2).png](.attachments.90533/image%20%282%29.png)
+![image](https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/3c8d4ace-a337-4359-a8e3-94d8718b4a07)
 
+* When the installer gets to this point, you will need to continue the process from your printer's touchscreen.
+
+![image](https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/afa62c35-4b5d-48ee-bbf2-41401b79b1a9)
 
 ### Run the On-printer Installer
 
