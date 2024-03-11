@@ -61,7 +61,7 @@ The firmware will download and then the rest of the installation process will co
 
 Eventually the installer should complete and you can power cycle your printer to boot into the X1Plus firmware.
 
-![image (16).png](.attachments.90533/image%20%2816%29.png)
+![image](https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/355f765b-e1b3-4e8f-88b8-04d584efed87)
 
 After power cycling you should see the following bootloader screen. At this point you can decide to Boot the X1Plus firmware from the SD card or check out the [advanced bootloader menu](/Bambu-Research-Group/X1Plus/wiki/User-Manual#bootloader-menu).
 
