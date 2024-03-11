@@ -16,17 +16,17 @@
 
 * Discover Printer and enter your LAN access code.
 
-![image](https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/b9dffacd-4d43-4d1c-b721-9dafc9ae1974)
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/b9dffacd-4d43-4d1c-b721-9dafc9ae1974" width=70%>
 
 
 * Check the "I know installing custom firmware is risky" checkbox.
 * Click the Install button. The firmware install process will start up:
 
-![image](https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/3c8d4ace-a337-4359-a8e3-94d8718b4a07)
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/3c8d4ace-a337-4359-a8e3-94d8718b4a07" width=70%>
 
 * When the installer gets to this point, you will need to continue the process from your printer's touchscreen.
 
-![image](https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/afa62c35-4b5d-48ee-bbf2-41401b79b1a9)
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/afa62c35-4b5d-48ee-bbf2-41401b79b1a9" width=70%>
 
 ### Run the On-printer Installer
 
@@ -61,7 +61,7 @@ The firmware will download and then the rest of the installation process will co
 
 Eventually the installer should complete and you can power cycle your printer to boot into the X1Plus firmware.
 
-![image](https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/355f765b-e1b3-4e8f-88b8-04d584efed87)
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/355f765b-e1b3-4e8f-88b8-04d584efed87" width=70%>
 
 After power cycling you should see the following bootloader screen. At this point you can decide to Boot the X1Plus firmware from the SD card or check out the [advanced bootloader menu](/Bambu-Research-Group/X1Plus/wiki/User-Manual#bootloader-menu).
 
@@ -81,10 +81,10 @@ See the [User Manual](/Bambu-Research-Group/X1Plus/wiki/User-Manual)
 * If you launch the installer with a slicer running, you will get an error.
 
 - Incorrect firmware version. The X1Plus installer only supports Firmware R (Third Party Firmware Plan / Rootable) firmware. [Please enroll your printer and install a compatible firmware version](https://bambulab.com/third-party-firmware/plan).<br />
-  <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/0b2d20ca-2bb3-4774-9060-03b0efc2f7ee" width=40%>
+  <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/0b2d20ca-2bb3-4774-9060-03b0efc2f7ee" width=60%>
 
 
 
 * X1Plus is already installed. If you are looking to update X1Plus, please follow [this information](/Bambu-Research-Group/X1Plus/wiki/User-Manual#upgrading-x1plus).<br />
-  <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/e6d6984d-7b21-42fe-a8fe-12269d003fa0" width=40%>
+  <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/e6d6984d-7b21-42fe-a8fe-12269d003fa0" width=60%>
 
