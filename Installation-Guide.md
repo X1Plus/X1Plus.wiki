@@ -69,7 +69,7 @@ After power cycling you should see the following bootloader screen. At this poin
 
 If your installation is successful, the bootloader should eventually load X1Plus. Enjoy your enhanced printer firmware!
 
-![image (17).png](.attachments.90533/image%20%2817%29.png)
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/a9165ae5-4e8b-4ee2-8bcc-b02ee74d3ed9" width=70%>
 
 ## Upgrade Steps
 
