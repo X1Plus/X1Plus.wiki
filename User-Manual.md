@@ -143,11 +143,9 @@ Correct time is not critically important on the X1 series of printers, but witho
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/db2b44bb-21aa-42ec-8cab-ccccf1e97c59" width=60%>
 
-
 ## Bootloader Menu
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/b329a34a-8aa9-4284-a0c8-72c6e126ada5" width=60%>
-
 
 - Start X1Plus from SD card
   - Loads the X1Plus you have installed on the currently inserted SD card
@@ -160,17 +158,19 @@ Correct time is not critically important on the X1 series of printers, but witho
 - Reset X1Plus Settings
   - Resets X1Plus-specific configuration settings to default. For example resets the screen lock PIN.
 
-
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/aaa2f0a7-a4ff-4a2b-8ca9-d120e7622cb1" width=60%>
 
 - Emergency Recovery Console
   - Starts up a number of features (ssh, serial console, etc) intended to allow troubleshooting and repair of a broken X1Plus bootloader. EXTREMELY DANGEROUS! It is very easy to permanently brick your printer using the recovery console.
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/28be6201-faf4-42f2-9938-b8806350fe45" width=60%>
 
-
 - Start built-in firmware with updater disabled
   - If you absolutely need to boot into the OEM firmware, this option will try to disable the OEM update function to prevent inadvertently erasing the bootloader and losing your ability to run or install X1Plus. Still, tread with extreme caution when running the OEM firmware, operating in LAN mode and avoiding use of Bambu Handy is still highly recommended.
+
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/e0cc77fd-85c0-48e3-ad06-0c5700797ff9" width=60%>
+
 - Start built-in firmware unmodified
   - Extremely dangerous if you intend to retain your ability to run or install X1Plus. Not recommended.
 
-
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/297594c2-a8c7-42f8-9f01-b3a92c6ce450" width=60%>
