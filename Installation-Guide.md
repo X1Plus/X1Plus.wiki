@@ -46,11 +46,11 @@ If you select "Yes! Install X1Plus!", the installation onto the SD card will beg
 
 Eventually you will be prompted to download the base firmware:
 
-![image (13).png](.attachments.90533/image%20%2813%29.png)
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/465034bc-6e37-4bfd-b3fd-6938b5ea5753" width=70%>
 
 The firmware will download and then the rest of the installation process will continue. The next steps are quite slow and will take several minutes. Be patient 🙂
 
-![image (14).png](.attachments.90533/image%20%2814%29.png)
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/27642971-d1eb-4530-a69d-d046ce8e7da9" width=70%>
 
 ![image (15).png](.attachments.90533/image%20%2815%29.png)
 
