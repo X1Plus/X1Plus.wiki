@@ -34,7 +34,7 @@
 
 Eventually the following screen should display. Press the green install button at the bottom.
 
-<a href="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/037c7ee5-cab9-4e37-842e-e21788762c81" width=70%>
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/037c7ee5-cab9-4e37-842e-e21788762c81" width=70%>
 
 The final confirmation screen should now display, asking you to verify if you want to install X1Plus.
 
