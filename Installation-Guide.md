@@ -31,11 +31,6 @@
 ### Run the On-printer Installer
 
 * After a minute or two the installer should start up on your printer.
-* You may see the following screens pop up as the installer starts up, this is completely normal:
-
-![image (7).png](.attachments.90533/image%20%287%29.png)
-
-![image (8).png](.attachments.90533/image%20%288%29.png)
 
 Eventually the following screen should display. Press the green install button at the bottom.
 
@@ -43,11 +38,11 @@ Eventually the following screen should display. Press the green install button a
 
 The final confirmation screen should now display, asking you to verify if you want to install X1Plus.
 
-![image (10).png](.attachments.90533/image%20%2810%29.png)
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/6c280528-9653-42bb-8a5d-d3d8d900f9ca" width=70%>
 
 If you select "Yes! Install X1Plus!", the installation onto the SD card will begin:
 
-![image (12).png](.attachments.90533/image%20%2812%29.png)
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/c573451a-6bb9-4421-83d0-29250b367478" width=70%>
 
 Eventually you will be prompted to download the base firmware:
 
