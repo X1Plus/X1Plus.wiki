@@ -155,7 +155,7 @@ Correct time is not critically important on the X1 series of printers, but witho
 - Start X1Plus installer
   - The preferred method for upgrading your X1Plus installations. Place the latest .x1p file in the root of the SD card and use this option.
 
-<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/0c12415d-3c27-48a7-9427-9a7a5298770b" width=60%">
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/0c12415d-3c27-48a7-9427-9a7a5298770b" width=60%>
 
 - Reset X1Plus Settings
   - Resets X1Plus-specific configuration settings to default. For example resets the screen lock PIN.
