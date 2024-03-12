@@ -48,11 +48,13 @@ Eventually you will be prompted to download the base firmware:
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/465034bc-6e37-4bfd-b3fd-6938b5ea5753" width=70%>
 
-The firmware will download and then the rest of the installation process will continue. The next steps are quite slow and will take several minutes. Be patient 🙂
+The firmware will download and then the rest of the installation process will continue.
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/27642971-d1eb-4530-a69d-d046ce8e7da9" width=70%>
 
-![image (15).png](.attachments.90533/image%20%2815%29.png)
+The next steps are quite slow and will take several minutes. Be patient 🙂
+
+<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/9b228b9b-d5a4-4d3a-8a90-4e3cafa0387a" width=70%>
 
 Eventually the installer should complete and you can power cycle your printer to boot into the X1Plus firmware.
 
