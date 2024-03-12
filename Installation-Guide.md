@@ -58,7 +58,7 @@ The next steps are quite slow and will take several minutes. Be patient 🙂
 
 Eventually the installer should complete and you can power cycle your printer to boot into the X1Plus firmware.
 
-<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/355f765b-e1b3-4e8f-88b8-04d584efed87" width=70%>
+<!-- <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/355f765b-e1b3-4e8f-88b8-04d584efed87" width=70%> -->
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/078644dd-2917-4733-9dc8-7e3db9955118" width=70%>
 
