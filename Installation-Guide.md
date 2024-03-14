@@ -1,30 +1,34 @@
-# X1Plus Install Guide for X1 and X1 Carbon printers
+# X1Plus Install Guide
 
-## Installation Process:
-### Prerequisites
-* An X1 or X1C printer (X1E is not currently supported) that's connected to the internet.
-* An installed Custom Firmware Plan "Rootable" firmware [as provided by Bambu Lab](https://bambulab.com/third-party-firmware/plan)
-* Micro SD Card (FAT32 formatted). 16GB or larger is recommended. High Endurance or Industrial cards are recommended.
-* The X1Plus Installer (Windows, Mac, Linux)
+Welcome to X1Plus!  Glad to have you aboard.  This document will guide you through installing the X1Plus custom firmware on your Bambu Lab X1 or X1 Carbon printer.
 
-### Find your LAN access code
+## Getting started
 
-* On your printer this can be found in Settings (<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/cce838a7-c4f7-4755-ae6c-ae82a952471d" width=18>) -> General . You will need to temporarily switch to LAN Only mode for this key to be revealed.
+To start off with, **make sure you have read and understand the [risks associated with installing X1Plus](wiki#risks)**.  On the balance, we think X1Plus is a good thing, but you should make sure you understand that **X1Plus comes with NO WARRANTY, EXPRESS OR IMPLIED**.  You'll also need the following things:
 
+* A Bambu Lab X1 or X1 Carbon printer that's connected to the Internet.  Bambu Lab X1E is not currently supported by X1Plus.
+* A MicroSD card, 16GB or larger, FAT32 formatted.  High Endurance or Industrial cards are recommended.
+* The latest [X1Plus Installer software](../releases) for your computer (Windows, Mac, and Linux are supported).
 
-### Run the Host-Side X1Plus Installer
+## Unlock your printer and get your access codes
 
-* Discover Printer and enter your LAN access code.
+Make sure that your printer has the latest version of Bambu Lab's Official Rootable Firmware.  To install it:
+
+* Go to the [Third Party Firmware Plan page on the Bambu Lab web site](https://bambulab.com/third-party-firmware/plan).  Log in, accept the terms, and attach your printer to the Third Party Firmware Plan.
+* Open the Bambu Handy app on your phone, and choose "downgrade".  Select the latest Official Rootable Firmware to be installed on your printer (it will have a version number between `01.06.06.55` and `01.06.99.99`).  Wait for it to install on your printer.
+* On your printer, follow the Bambu Lab directions to enable root SSH access ... screenshot ...  Write down the SSH password and LAN access code ... Settings (<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/cce838a7-c4f7-4755-ae6c-ae82a952471d" width=18>) -> General.
+
+## Start the X1Plus Installer on your computer
+
+* Before you start the installer, **make sure that you have closed all slicer software, including Bambu Studio and Orca Slicer**.  The installation may fail otherwise.
+* Unpack the installer bundle as appropriate for your computer, and launch the installer binary.
+* Select your printer, enter your LAN access code, and then enter the root password.
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/63362209/b9dffacd-4d43-4d1c-b721-9dafc9ae1974" width=70%>
 
-
-* Check the "I know installing custom firmware is risky" checkbox.
-* Click the Install button. The firmware install process will start up:
-
-<img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/3c8d4ace-a337-4359-a8e3-94d8718b4a07" width=70%>
-
-* When the installer gets to this point, you will need to continue the process from your printer's touchscreen.
+* If you understand the risks, check the "I know installing custom firmware is risky" checkbox.
+* Click the "Install X1Plus" button.  The firmware install process will begin; it will take a few minutes to copy files to your printer, so be patient.
+* When the installer is ready, it will instruct you to continue the process from your printer's touchscreen.
 
 <img src="https://github.com/Bambu-Research-Group/X1Plus/assets/43738861/afa62c35-4b5d-48ee-bbf2-41401b79b1a9" width=70%>
 
