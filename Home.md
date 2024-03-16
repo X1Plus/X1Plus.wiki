@@ -1,4 +1,4 @@
-![wiki-logo](https://github.com/Bambu-Research-Group/X1Plus/assets/87427/fc3d6a24-3f65-4e96-a91f-b7d1aa568523)
+![wiki-logo](/images/fc3d6a24-3f65-4e96-a91f-b7d1aa568523)
 
 # Welcome to X1Plus!
 
@@ -42,4 +42,4 @@ Hopefully this helps you decide if you want to install X1Plus.  If you'd like to
 
 # Sounds good! Now what?
 
-Ready to get started?  Check out the [installation guide](/Bambu-Research-Group/X1Plus/wiki/Installation-Guide) or [user manual](/Bambu-Research-Group/X1Plus/wiki/User-Manual)!
+Ready to get started?  Check out the [installation guide](Installation-Guide) or [user manual](User-Manual)!
