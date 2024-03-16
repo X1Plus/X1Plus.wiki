@@ -1,6 +1,6 @@
 Your new community enhanced experience for X1 and X1C printers
 
-<img src="/images/a9165ae5-4e8b-4ee2-8bcc-b02ee74d3ed9.png" width=60%>
+<img src="images/a9165ae5-4e8b-4ee2-8bcc-b02ee74d3ed9.png" width=60%>
 
 
 # Important Information
@@ -28,7 +28,7 @@ We would recommend still reading the guides and documentation from Bambu Lab eve
 
 # X1Plus Features
 ## Settings - General
-<img src="/images/dad43b9f-4709-4e97-be73-9c04781d24f0.png" width=60%>
+<img src="images/dad43b9f-4709-4e97-be73-9c04781d24f0.png" width=60%>
 
 On this page, there are a number of quality of life improvements made to the OEM firmware.
 ### Network Section
@@ -45,10 +45,10 @@ This is used to toggle the SSH server as well as rotate the SSH password. The 	u
 ### Firmware Version
 In this screen you can see all of the firmware versions for individual components of the machine. You can tap on each item for more information and to see the hardware revision for that component (if applicable).
 
-<img src="/images/53cd32f8-6164-43a9-a113-1288664ec6ea.png" width=60%>
+<img src="images/53cd32f8-6164-43a9-a113-1288664ec6ea.png" width=60%>
 
 ### Screen Lock
-<img src="/images/8d9563e6-6983-49a9-b078-eeb16ca2638c.png" width=60%>
+<img src="images/8d9563e6-6983-49a9-b078-eeb16ca2638c.png" width=60%>
 
 The screen lock provides a low-security anti-tamper option for curious hands, public spaces etc.
 - Screen Saver Only
@@ -64,39 +64,39 @@ The screen lock provides a low-security anti-tamper option for curious hands, pu
 - In here you can see various statistics for your printer and AMS units (if attached). This data can be helpful when determining when to replace the consumables within your AMS.
 - You can also tell your printer that you've lubricated your lead screws (even if you haven't and you're called Joel)
 
-<img src="/images/77ed4ca1-2b79-4485-be08-4156a82ef288.png" width=60%>
+<img src="images/77ed4ca1-2b79-4485-be08-4156a82ef288.png" width=60%>
 
 ## Settings - Tools
-<img src="/images/5522d8eb-efe9-4f2d-a043-3f5964dcaaa8.png" width=60%>
+<img src="images/5522d8eb-efe9-4f2d-a043-3f5964dcaaa8.png" width=60%>
 
 ### Bed Mesh Calibration
 On this page you can run a bed mesh calibration routine (in a similar manner to you can on OEM firmware before a print), but you can also then visualise the measured data to assist with tramming or to establish whether there your bed is warped.
 If this routine shows that your bed is out of tram, you can run the guided tramming routine to level correct this. This may be needed after the replacement of a heatbed sensor, or a complete bed.
 
-<img src="/images/5830a98d-cbce-4a5d-ba51-71ef0ba7f608.png" width=60%>
+<img src="images/5830a98d-cbce-4a5d-ba51-71ef0ba7f608.png" width=60%>
 
 
-<img src="/images/89da33a5-20be-4f35-9445-8dd1abfd126d.png" width=60%>
+<img src="images/89da33a5-20be-4f35-9445-8dd1abfd126d.png" width=60%>
 
 
 ### Vibration Compensation
 The Vibration Compensation (also known as input shaper) is used to identify resonant frequencies in the printer’s motion system and apply a shaped output of the printers movements in order to reduce ‘ghosting’ on prints. Calibration is done automatically and the data is exported and viewed as a graph. Major shifts in resonant frequencies without relocation can indicate that your printer requires maintenance. The compensation routine within the custom firmware uses a slightly altered frequency range vs stock firmware because this altered range appears to result in a greater calibration success rate.
 
-<img src="/images/2bab5c48-c819-4cf1-a5e6-1fe5b81dbba4.png" width=60%>
+<img src="images/2bab5c48-c819-4cf1-a5e6-1fe5b81dbba4.png" width=60%>
 
-<img src="/images/9adca155-c337-465d-8bff-abb663eb1784.png" width=60%>
+<img src="images/9adca155-c337-465d-8bff-abb663eb1784.png" width=60%>
 
 ### On-Screen Console
 This is a built-in terminal providing root shell access to the printer via on-screen keyboard, as well as a console for sending live G-Code commands.
 As all shell commands are sent as root, it's quite easy to cause irrecoverable damage to the printer firmware, so be very careful.
 
-<img src="/images/d9959ae8-feed-4201-b843-177dcf95976f.png" width=60%>
+<img src="images/d9959ae8-feed-4201-b843-177dcf95976f.png" width=60%>
 
-<img src="/images/1f45797a-5b56-44e7-a3cb-044fc2b2a612.png" width=60%>
+<img src="images/1f45797a-5b56-44e7-a3cb-044fc2b2a612.png" width=60%>
 
 
 ## Tools -> Hardware
-<img src="/images/6f17d566-b424-4aee-9767-bfaab71ca8af.png" width=60%>
+<img src="images/6f17d566-b424-4aee-9767-bfaab71ca8af.png" width=60%>
 
 ### Interface - Buttons
 Here you can re-map the physical buttons on the top of the printer to perform custom actions
@@ -111,10 +111,10 @@ Changes to the defined actions take effect immediately
 You may personalize both the home screen and printing progress screen by uploading your own imagery to the following locations:
 
 Home screen image storage image:
-/x1plus/printers/\<serialnumber>/images/home.png
+/x1plus/printers/\<serialnumber>images/home.png
 
 Priting progress screen image:
-/x1plus/printers/\<serialnumber>/images/printing.png
+/x1plus/printers/\<serialnumber>images/printing.png
 
 Images with a transparent background are recommended.
 
@@ -133,7 +133,7 @@ VNC control of your printer permits remote control of functions that are only ac
 SSH login to the printer and run the script 
 ` /usr/bin/start_bbl_screen_vnc.sh ` and you can connect to the printer with a VNC client on the default port 5900. Screen responsiveness will be relatively slow due to the slow wifi speed, although this is still improved compared to stock firmware.
 
-<img src="/images/08239947-6ee3-413d-a6ac-6ae1331791c2.png" width=60%>
+<img src="images/08239947-6ee3-413d-a6ac-6ae1331791c2.png" width=60%>
 
 
 ## Custom NTP Time Server
@@ -141,11 +141,11 @@ X1Plus will accept and use NTP time servers provided to it via DHCP option 42.
 You can use the command `ntpq -p` from the terminal to confirm that this is working.
 Correct time is not critically important on the X1 series of printers, but without it, anything that gives a time (eg. calibration results) may not display correctly. A local NTP server can enable correct time without giving the printer access to the internet.
 
-<img src="/images/db2b44bb-21aa-42ec-8cab-ccccf1e97c59.png" width=60%>
+<img src="images/db2b44bb-21aa-42ec-8cab-ccccf1e97c59.png" width=60%>
 
 ## Bootloader Menu
 
-<img src="/images/b329a34a-8aa9-4284-a0c8-72c6e126ada5.png" width=60%>
+<img src="images/b329a34a-8aa9-4284-a0c8-72c6e126ada5.png" width=60%>
 
 - Start X1Plus from SD card
   - Loads the X1Plus you have installed on the currently inserted SD card
@@ -153,24 +153,24 @@ Correct time is not critically important on the X1 series of printers, but witho
 - Start X1Plus installer
   - The preferred method for upgrading your X1Plus installations. Place the latest .x1p file in the root of the SD card and use this option.
 
-<img src="/images/0c12415d-3c27-48a7-9427-9a7a5298770b.png" width=60%>
+<img src="images/0c12415d-3c27-48a7-9427-9a7a5298770b.png" width=60%>
 
 - Reset X1Plus Settings
   - Resets X1Plus-specific configuration settings to default. For example resets the screen lock PIN.
 
-<img src="/images/aaa2f0a7-a4ff-4a2b-8ca9-d120e7622cb1.png" width=60%>
+<img src="images/aaa2f0a7-a4ff-4a2b-8ca9-d120e7622cb1.png" width=60%>
 
 - Emergency Recovery Console
   - Starts up a number of features (ssh, serial console, etc) intended to allow troubleshooting and repair of a broken X1Plus bootloader. EXTREMELY DANGEROUS! It is very easy to permanently brick your printer using the recovery console.
 
-<img src="/images/28be6201-faf4-42f2-9938-b8806350fe45.png" width=60%>
+<img src="images/28be6201-faf4-42f2-9938-b8806350fe45.png" width=60%>
 
 - Start built-in firmware with updater disabled
   - If you absolutely need to boot into the OEM firmware, this option will try to disable the OEM update function to prevent inadvertently erasing the bootloader and losing your ability to run or install X1Plus. Still, tread with extreme caution when running the OEM firmware, operating in LAN mode and avoiding use of Bambu Handy is still highly recommended.
 
-<img src="/images/e0cc77fd-85c0-48e3-ad06-0c5700797ff9.png" width=60%>
+<img src="images/e0cc77fd-85c0-48e3-ad06-0c5700797ff9.png" width=60%>
 
 - Start built-in firmware unmodified
   - Extremely dangerous if you intend to retain your ability to run or install X1Plus. Not recommended.
 
-<img src="/images/297594c2-a8c7-42f8-9f01-b3a92c6ce450.png" width=60%>
+<img src="images/297594c2-a8c7-42f8-9f01-b3a92c6ce450.png" width=60%>
