@@ -1,4 +1,4 @@
-![wiki-logo](wiki/images/fc3d6a24-3f65-4e96-a91f-b7d1aa568523)
+![wiki-logo](images/fc3d6a24-3f65-4e96-a91f-b7d1aa568523)
 
 # Welcome to X1Plus!
 
