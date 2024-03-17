@@ -4,7 +4,7 @@ Welcome to X1Plus!  We're glad to have you aboard.  This document will guide you
 
 ## Getting started
 
-To start off with, **make sure you have read and understand the [risks associated with installing X1Plus](wiki#risks)**.  On the balance, we think X1Plus is a good thing, but you should make sure you understand that **X1Plus comes with NO WARRANTY, EXPRESS OR IMPLIED**.  You'll also need the following things:
+To start off with, **make sure you have read and understand the [risks associated with installing X1Plus](/X1Plus/X1Plus/wiki#risks)**.  On the balance, we think X1Plus is a good thing, but you should make sure you understand that **X1Plus comes with NO WARRANTY, EXPRESS OR IMPLIED**.  You'll also need the following things:
 
 * A Bambu Lab X1 or X1 Carbon printer that's connected to the Internet.  Bambu Lab X1E is not currently supported by X1Plus.
 * A MicroSD card, 16GB or larger, FAT32 formatted.  High Endurance or Industrial cards are recommended.
