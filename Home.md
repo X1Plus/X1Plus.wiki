@@ -43,3 +43,5 @@ Hopefully this helps you decide if you want to install X1Plus.  If you'd like to
 # Sounds good! Now what?
 
 Ready to get started?  Check out the [installation guide](Installation-Guide) or [user manual](User-Manual)!
+
+You can also join us on the official [X1Plus Discord Server](https://discord.gg/4SfCufp6SB)
