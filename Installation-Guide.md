@@ -16,7 +16,7 @@ Make sure that your printer has the latest version of Bambu Lab's Official Roota
 
 * Go to the [Third Party Firmware Plan page on the Bambu Lab web site](https://bambulab.com/third-party-firmware/plan).  Log in, accept the terms, and attach your printer to the Third Party Firmware Plan.
 * Open the Bambu Handy app on your phone, and choose "downgrade".  Select the latest Official Rootable Firmware to be installed on your printer (it will have a version number between `01.06.06.55` and `01.06.99.99`).  Wait for it to install on your printer.
-* On your printer, enable root SSH access.  Go to <img src="https://github.com/X1Plus/X1Plus/assets/43738861/b8573db6-4433-4f3d-aae5-3a37c4f62354"> -> **General**, and write down the **Access Code**; this is your LAN access code.  Then, tap on **Third Party Firmware Plan**, and follow the directions to unlock your printer's firmware.  The **General** tab should look as shown below.
+* On your printer, enable root SSH access.  Go to <img src="https://github.com/X1Plus/X1Plus/assets/43738861/b8573db6-4433-4f3d-aae5-3a37c4f62354" width=30> -> **General**, and write down the **Access Code**; this is your LAN access code.  Then, tap on **Third Party Firmware Plan**, and follow the directions to unlock your printer's firmware.  The **General** tab should look as shown below.
 
 
 <p align="center"><img src="images/a88887c7-e227-4654-b67f-1d6761c6d9f3.png" width=640 /></p>
