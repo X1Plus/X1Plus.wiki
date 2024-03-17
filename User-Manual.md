@@ -139,7 +139,7 @@ SSH login to the printer and run the script
 ## Custom NTP Time Server
 X1Plus will accept and use NTP time servers provided to it via DHCP option 42.
 You can use the command `ntpq -p` from the terminal to confirm that this is working.
-Correct time is not critically important on the X1 series of printers, but without it, anything that gives a time (eg. calibration results) may not display correctly. A local NTP server can enable correct time without giving the printer access to the internet.
+Correct time is not critically important on the X1 series of printers, but without it, anything that gives a time (eg. calibration results) may not display correctly. A local network NTP server can facilitate correct time without giving the printer direct access to the internet.
 
 <img src="images/db2b44bb-21aa-42ec-8cab-ccccf1e97c59.png" width=60%>
 
@@ -171,6 +171,6 @@ Correct time is not critically important on the X1 series of printers, but witho
 <img src="images/e0cc77fd-85c0-48e3-ad06-0c5700797ff9.png" width=60%>
 
 - Start built-in firmware unmodified
-  - Extremely dangerous if you intend to retain your ability to run or install X1Plus. Not recommended.
+  - Can be dangerous if you intend to retain your ability to run or install X1Plus. Not generally recommended.
 
 <img src="images/297594c2-a8c7-42f8-9f01-b3a92c6ce450.png" width=60%>
