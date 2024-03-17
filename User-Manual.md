@@ -111,10 +111,10 @@ Changes to the defined actions take effect immediately
 You may personalize both the home screen and printing progress screen by uploading your own imagery to the following locations:
 
 Home screen image storage image:
-/x1plus/printers/\<serialnumber>images/home.png
+/x1plus/printers/\<serialnumber>/images/home.png
 
 Priting progress screen image:
-/x1plus/printers/\<serialnumber>images/printing.png
+/x1plus/printers/\<serialnumber>/images/printing.png
 
 Images with a transparent background are recommended.
 
