@@ -100,11 +100,21 @@ As all shell commands are sent as root, it's quite easy to cause irrecoverable d
 <img src="images/6f17d566-b424-4aee-9767-bfaab71ca8af.png" width=60%>
 
 ### Interface - Buttons
-Here you can re-map the physical buttons on the top of the printer to perform custom actions
+Here you can re-map the physical buttons on the top of the printer to perform custom actions. 
 
-You can define actions for short press (less than 2 seconds) and long press (more than 2 seconds).
-Changes to the defined actions take effect immediately
+Two actions for each button can be saved, and the duration of the button press determines which action is executed. A "short press" is detected when either the e-stop or power button is held down less than 850 milliseconds, while a "long press" is any button press that's held down for over 850 milliseconds.
 
+X1Plus sets the following actions as defaults for the power and e-stop buttons:
+> Power button
+> `Short Press`: Toggle LCD        _Long Press_: Reboot
+> E-stop button
+> _Short Press_: Pause print       _Long Press_: Abort print
+
+You can adjust each of these settings, and the changes to the defined actions take effect immediately. Please note that the e-stop button functions differently than it does on stock firmware, and it will immediately abort your print rather than displaying a dialog box asking if you want to abort. 
+
+The "Set Temp" action will only be run if the printer is not running a print or calibration sequence. Each button can be mapped to set the bed or nozzle temperature to the value specified. 
+
+The "Run Macro" action allows you to run a Gcode file or a Python script with a button press. To test this feature, a sample macro is provided in `/usr/etc/macros/preheat.py`. Any changes you make to this script will be overwritten when you update X1Plus, so it is recommended to store your macros on your SD card. The sample macro lifts the build plate up to the toolhead and enables the bed heater and fans, and then it will monitor chamber temperature until it reaches 45°C (or the temperature you have set). 
 
 ## Personalization
 
