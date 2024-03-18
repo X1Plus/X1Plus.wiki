@@ -80,11 +80,11 @@ If your installation is successful, the printer should load X1Plus.  (It may tak
 
 * **X1Plus is already installed.** If you are looking to update X1Plus, please follow [the upgrade guide in the X1Plus User Manual](User-Manual#upgrading-x1plus).
 
-<p align="center"><img src="images/e6d6984d-7b21-42fe-a8fe-12269d003fa0.png" width=30%></p>
+<p align="center"><img src="images/e6d6984d-7b21-42fe-a8fe-12269d003fa0.png" width=60%></p>
 
 * **ECONNRESET.** This is typically caused by noisy/unreliable WiFi. If you can, try moving your printer closer to your router/AP (but not closer than 1m).
 You can also try and use "WiFi compatibility mode" by clicking the *Install* button on the installer 10 times.
 
-<p align="center"><img src="https://github.com/X1Plus/X1Plus/assets/63362209/ee8f4784-e4c8-494f-8577-ee2493414543" width=30%></p>
+<p align="center"><img src="https://github.com/X1Plus/X1Plus/assets/63362209/ee8f4784-e4c8-494f-8577-ee2493414543" width=45%></p>
 
 
