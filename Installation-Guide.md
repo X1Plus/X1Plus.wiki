@@ -78,7 +78,7 @@ If your installation is successful, the printer should load X1Plus.  (It may tak
 
 <p align="center"><img src="images/0b2d20ca-2bb3-4774-9060-03b0efc2f7ee.png" width=60%></p>
 
-* **Issues with discovery or LAN code denied** If you cannot proceed in the installer after entering your LAN code, and you have already closed any slicers that are open, log out of your Bambu account on the touchscreen, log back in, and reboot the printer. The installer uses MQTT to initiate certain steps of X1Plus' installation, so please also ensure that any applications you use that send MQTT commands to the device are disabled during installation.
+* **Issues with discovery or LAN code denied.** If you cannot proceed in the installer after entering your LAN code, and you have already closed any slicers that are open, log out of your Bambu account on the touchscreen, log back in, and reboot the printer. Additionally, The installer uses MQTT to initiate certain steps of X1Plus' installation, so please also ensure that any applications you use that send MQTT commands to the device are disabled during installation.
 
 * **X1Plus is already installed.** If you are looking to update X1Plus, please follow [the upgrade guide in the X1Plus User Manual](User-Manual#upgrading-x1plus).
 
