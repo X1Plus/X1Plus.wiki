@@ -120,16 +120,22 @@ The "Run Macro" action allows you to run a Gcode file or a Python script with a 
 
 ## Personalization
 
-### Home Screen & Printing Screen images:
-You may personalize both the home screen and printing progress screen by uploading your own imagery to the following locations:
+### Home Screen, Printing Screen, and Screenlock images:
+You may personalize both the home screen, printing progress screen, and screenlock images by uploading files to your SD card to the default filepaths listed below or to custom filepaths which can be defined in `printer.json`. 
 
-Home screen image storage image:
-/x1plus/printers/\<serialnumber>/images/home.png
+Home screen image:
+_Default:_ /x1plus/printers/\<serialnumber>/images/home.png
+_Custom:_ /config/screen/printer.json setting `cfw_home_image`
 
-Priting progress screen image:
-/x1plus/printers/\<serialnumber>/images/printing.png
+Printing progress screen image:
+_Default:_ /x1plus/printers/\<serialnumber>/images/printing.png
+_Custom:_ /config/screen/printer.json setting `cfw_print_image`
 
-Images with a transparent background are recommended.
+Lock screen image:
+_Default:_ /x1plus/lockscreen.png
+_Custom:_ /config/screen/printer.json setting `cfw_lockscreen_image`
+
+Images with a transparent background are recommended. Aspect ratios are preserved, but if an image with a large filesize is selected, this can create lag in the UI, so it is recommended to scale file sizes down ahead of time. 
 
 ### Lock Screen
 You can also add text and imagery to the X1Plus lock screen, see [*Screen Lock*](#screen-lock)
