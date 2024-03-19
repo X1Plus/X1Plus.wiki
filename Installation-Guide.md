@@ -89,4 +89,4 @@ You can also try and use "WiFi compatibility mode" by clicking the *Install* but
 
 <p align="center"><img src="https://github.com/X1Plus/X1Plus/assets/63362209/ee8f4784-e4c8-494f-8577-ee2493414543" width=45%></p>
 
-
+.
