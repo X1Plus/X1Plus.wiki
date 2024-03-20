@@ -102,21 +102,31 @@ As all shell commands are sent as root, it's quite easy to cause irrecoverable d
 ### Interface - Buttons
 Here you can re-map the physical buttons on the top of the printer to perform custom actions. 
 
-Two actions for each button can be saved, and the duration of the button press determines which action is executed. A "short press" is detected when either the e-stop or power button is held down less than 850 milliseconds, while a "long press" is any button press that's held down for over 850 milliseconds.
+Two actions for each button can be saved, and the duration of the button press determines which action is executed. A short button press is detected when the duration of pressing the power/estop buttons is under 850 milliseconds, and a long press is any button press longer than 850 milliseconds.
 
-X1Plus sets the following actions as defaults for the power and e-stop buttons:
-> `Power button`\
-> Short Press: Toggle LCD\
-> Long Press: Reboot\
-> `E-stop button`\
-> Short Press: Pause print\
-> Long Press: Abort print
+Stock firmware button actions:
+- `Power button`: Toggle the LCD screen
+- `Estop button`: Abort print (only if the user accepts a dialog box)
 
-You can adjust each of these settings, and the changes to the defined actions take effect immediately. Please note that the e-stop button functions differently than it does on stock firmware, and it will immediately abort your print rather than displaying a dialog box asking if you want to abort. 
+X1Plus default button actions:
+- `Power button`
+- Short Press: Toggle LCD
+- Long Press: Reboot
+- `E-stop button`
+- Short Press: Pause print
+- Long Press: Abort print: print is aborted with no dialog. It is the e-stop button after all
 
-The "Set Temp" action will only be run if the printer is not running a print or calibration sequence. Each button can be mapped to set the bed or nozzle temperature to the value specified. 
+You can adjust each of these settings, and the changes to the defined actions take effect immediately. The following actions can be mapped to each button:
+- **Reboot**: reboots the AP board
+- **Set Temp**: set the temperature of the bed or the nozzle to the value you choose.
+- **Pause print**: if the printer is printing, it will pause it.
+- **Abort print**: cancel an active print. Unlike on stock firmware, this will cancel without needing to accept a touchscreen prompt\
+- **Toggle LCD:** Same function as on stock firmware, however this feature can also be used to toggle the device passcode. Rather than waiting for the timer, you can enable this feature and lock the printer with either the estop or power buttons. 
+- **Run macro**: 
+Gcode macros: This will run a gcode or a Python script, which you provide the filepath for. Gcode must be formatted correctly, and as an example, make sure any comments are blocked by `;` - otherwise the printer will have trouble parsing it. 
 
-The "Run Macro" action allows you to run a Gcode file or a Python script with a button press. To test this feature, a sample macro is provided in `/usr/etc/macros/preheat.py`. Any changes you make to this script will be overwritten when you update X1Plus, so it is recommended to store your macros on your SD card. The sample macro lifts the build plate up to the toolhead and enables the bed heater and fans, and then it will monitor chamber temperature until it reaches 45°C (or the temperature you have set). 
+Python macros: X1Plus comes packaged with Python 3.10, and you can create fairly complex gcode macros with this. The executable is located in `/opt/python/bin/python3` and you can find a sample Python macro in `/usr/etc/macros/preheat.py` in which the user can specify a set temperature for the chamber. This script is a good example of how you can control Gcode, run a background process, logging data, and publish DDS messages. We hope this will allow more users to contribute to this project, and we hope this will evolve into a plugin system. 
+
 
 ## Personalization
 
