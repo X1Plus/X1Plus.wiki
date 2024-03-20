@@ -172,6 +172,12 @@ Executing the script located at `/usr/bin/camera_debug.sh` enables real-time vie
 
 Currently, this feature may not seem very useful. However, it holds potential for creating interesting timelapses or videos in the future.
 
+## Screen service restart
+
+If your screen service needs a restart, you may use this command from the SSH console: `/etc/init.d/S99screen_service restart`. This is especially useful after running VNC server or camera debug scripts, as they may stop the screen service.
+
+It is still recommended to reboot your printer after running those scripts to ensure that all scripts are launched in the order they are intended.
+
 ## Bootloader Menu
 
 <img src="images/b329a34a-8aa9-4284-a0c8-72c6e126ada5.png" width=60%>
