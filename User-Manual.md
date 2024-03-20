@@ -172,6 +172,8 @@ Executing the script located at `/usr/bin/camera_debug.sh` enables real-time vie
 
 Currently, this feature may not seem very useful. However, it holds potential for creating interesting timelapses or videos in the future.
 
+<img src="images/edba89d9-1e97-4b5e-84c3-eb8ee23e88bf.jpg" width=60%>
+
 ## Screen service restart
 
 If your screen service needs a restart, you may use this command from the SSH console: `/etc/init.d/S99screen_service restart`. This is especially useful after running VNC server or camera debug scripts, as they may stop the screen service.
