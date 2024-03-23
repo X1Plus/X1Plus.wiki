@@ -1,6 +1,6 @@
 # Undocumented BBL Linux OS Features
 
-⚠ Disclaimer: These features may or may not be officially supported by the X1Plus. Improper use may brick or otherwise damage your printer. Proceed with caution. ⚠
+⚠ Disclaimer: These features are not officially supported by the X1Plus. Improper use may brick or otherwise damage your printer. Proceed with caution. ⚠
 
 ## Toolhead camera access
 
