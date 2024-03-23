@@ -2,6 +2,10 @@
 
 Welcome to X1Plus!  We're glad to have you aboard.  This document will guide you through installing the X1Plus custom firmware on your Bambu Lab X1 or X1 Carbon printer.  This guide describes how to install X1Plus for the first time; to upgrade an existing X1Plus installation, follow the steps in the [X1Plus User Manual](User-Manual).
 
+## Step by step guide video
+
+[Michael Laws @ Teaching Tech](https://www.youtube.com/@TeachingTech) has generously provided a step by step guide video you can use along with this documentation to install X1Plus on your printer. You can watch it here: https://www.youtube.com/watch?v=39UJQnr2Iko
+
 ## Getting started
 
 To start off with, **make sure you have read and understand the [risks associated with installing X1Plus](/X1Plus/X1Plus/wiki#risks)**.  On the balance, we think X1Plus is a good thing, but you should make sure you understand that **X1Plus comes with NO WARRANTY, EXPRESS OR IMPLIED**.  You'll also need the following things:
