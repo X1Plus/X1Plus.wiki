@@ -117,13 +117,10 @@ X1Plus default button actions:
 - Long Press: Abort print: print is aborted with no dialog. It is the e-stop button after all
 
 You can adjust each of these settings, and the changes to the defined actions take effect immediately. The following actions can be mapped to each button:
-- **Reboot**: reboots the AP board
-- **Set Temp**: set the temperature of the bed or the nozzle to the value you choose.
-- **Pause print**: if the printer is printing, it will pause it.
-- **Abort print**: cancel an active print. Unlike on stock firmware, this will cancel without needing to accept a touchscreen prompt\
+- **Reboot**: runs the command `reboot` which restarts the AP board
+- **Pause print**: if the printer is printing, it will pause it. If it's paused, pressing the button again will resume your print.
+- **Abort print**: cancel an active print. Unlike on stock firmware, this will cancel without needing to accept a touchscreen prompt
 - **Toggle LCD:** Same function as on stock firmware, however this feature can also be used to toggle the device passcode. Rather than waiting for the timer, you can enable this feature and lock the printer with either the estop or power buttons. 
-- **Run macro**: 
-Gcode macros: This will run a gcode or a Python script, which you provide the filepath for. Gcode must be formatted correctly, and as an example, make sure any comments are blocked by `;` - otherwise the printer will have trouble parsing it. 
 
 Python macros: X1Plus comes packaged with Python 3.10, and you can create fairly complex gcode macros with this. The executable is located in `/opt/python/bin/python3` and you can find a sample Python macro in `/usr/etc/macros/preheat.py` in which the user can specify a set temperature for the chamber. This script is a good example of how you can control Gcode, run a background process, logging data, and publish DDS messages. We hope this will allow more users to contribute to this project, and we hope this will evolve into a plugin system. 
 
@@ -131,19 +128,19 @@ Python macros: X1Plus comes packaged with Python 3.10, and you can create fairly
 ## Personalization
 
 ### Home Screen, Printing Screen, and Screenlock images:
-You may personalize both the home screen, printing progress screen, and screenlock images by uploading files to your SD card to the default filepaths listed below or to custom filepaths which can be defined in `/config/screen/printer.json`. 
+You may personalize both the home screen, printing progress screen, and screenlock images by uploading files to your SD card to the default filepaths listed below or to custom filepaths which can be defined in `/config/screen/printer.json`. Custom filepaths will also allow you to display .jpg files in addition to .png files.
 
 Home screen image:\
 _Default:_ `/x1plus/printers/<serialnumber>/images/home.png`\
-_Custom:_ `cfw_home_image`
+_Custom:_ `"cfw_home_image": "/mnt/sdcard/x1plus/custom.png"`
 
 Printing progress screen image:\
 _Default:_ `/x1plus/printers/<serialnumber>/images/printing.png`\
-_Custom:_ `cfw_print_image`
+_Custom:_ `"cfw_print_image": "/mnt/sdcard/x1plus/custom.png"`
 
 Lock screen image:\
 _Default:_ `/x1plus/lockscreen.png`\
-_Custom:_  `cfw_lockscreen_image`
+_Custom:_  `"cfw_lockscreen_image": "/mnt/sdcard/x1plus/custom.png"`
 
 Images with a transparent background are recommended. Aspect ratios are preserved, but if an image with a large filesize is selected, this can create lag in the UI, so it is recommended to scale file sizes down ahead of time. 
 
