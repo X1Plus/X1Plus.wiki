@@ -1,3 +1,4 @@
+<!-- TRANSLATE-README-LANGUAGES-START -->
 # Undocumented BBL Linux OS Features
 
 ⚠ Disclaimer: These features are not officially supported by the X1Plus. Improper use may brick or otherwise damage your printer. Proceed with caution. ⚠
@@ -19,3 +20,4 @@ Currently, this feature may not seem very useful. However, it holds potential fo
 If your screen service needs a restart, you may use this command from the SSH console: `/etc/init.d/S99screen_service restart`. This is especially useful after running VNC server or camera debug scripts, as they may stop the screen service.
 
 It is still recommended to reboot your printer after running those scripts to ensure that all scripts are launched in the order they are intended.
+<!-- TRANSLATE-README-LANGUAGES-END -->

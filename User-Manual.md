@@ -1,3 +1,4 @@
+<!-- TRANSLATE-README-LANGUAGES-START -->
 Your new community enhanced experience for X1 and X1C printers
 
 <img src="images/a9165ae5-4e8b-4ee2-8bcc-b02ee74d3ed9.png" width=60%>
@@ -210,3 +211,4 @@ You can bypass the bootloader and boot straight into OEM firmware by holding dow
 buttons while powering on the printer. You may release the buttons once the printer interior lighting turns on.
 
 Bypassing the bootloader can be useful if your X1Plus installation becomes corrupt for some reason.
+<!-- TRANSLATE-README-LANGUAGES-END -->
