@@ -204,7 +204,8 @@ Correct time is not critically important on the X1 series of printers, but witho
 ## Bootloader Bypass
 
 You can bypass the bootloader and boot straight into OEM firmware by holding down the 
-![image](https://github.com/X1Plus/X1Plus/assets/43738861/c7e70e26-1db9-482b-9571-1f289f0cd969) and 
+![image](https://github.com/X1Plus/X1Plus/assets/43738861/5b4f27f8-b19f-44db-9a66-a0947d48e31a)
+ and 
 ![image](https://github.com/X1Plus/X1Plus/assets/43738861/3180bf75-e754-4886-b60e-84ef714c45ad)
 buttons while powering on the printer. You may release the buttons once the printer interior lighting turns on.
 
