@@ -1,7 +1,7 @@
 <!-- TRANSLATE-README-LANGUAGES-START -->
 # X1Plus Install Guide
 
-Welcome to X1Plus!  We're glad to have you aboard.  This document will guide you through installing the X1Plus custom firmware on your Bambu Lab X1 or X1 Carbon printer.  This guide describes how to install X1Plus for the first time; to upgrade an existing X1Plus installation, follow the steps in the [X1Plus User Manual](User-Manual).
+Welcome to X1Plus!  We're glad to have you aboard.  This document will guide you through installing the X1Plus custom firmware on your Bambu Lab X1 Carbon printer.  This guide describes how to install X1Plus for the first time; to upgrade an existing X1Plus installation, follow the steps in the [X1Plus User Manual](User-Manual).
 
 ## Step by step guide video
 
