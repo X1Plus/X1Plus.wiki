@@ -200,3 +200,12 @@ Correct time is not critically important on the X1 series of printers, but witho
   - Can be dangerous if you intend to retain your ability to run or install X1Plus. Not generally recommended.
 
 <img src="images/297594c2-a8c7-42f8-9f01-b3a92c6ce450.png" width=60%>
+
+## Bootloader Bypass
+
+You can bypass the bootloader and boot straight into OEM firmware by holding down the 
+![image](https://github.com/X1Plus/X1Plus/assets/43738861/c7e70e26-1db9-482b-9571-1f289f0cd969) and 
+![image](https://github.com/X1Plus/X1Plus/assets/43738861/3180bf75-e754-4886-b60e-84ef714c45ad)
+buttons while powering on the printer. You may release the buttons once the printer interior lighting turns on.
+
+Bypassing the bootloader can be useful if your X1Plus installation becomes corrupt for some reason.
