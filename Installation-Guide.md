@@ -1,4 +1,3 @@
-<!-- TRANSLATE-README-LANGUAGES-START -->
 # X1Plus Install Guide
 
 Welcome to X1Plus!  We're glad to have you aboard.  This document will guide you through installing the X1Plus custom firmware on your Bambu Lab X1 Carbon printer.  This guide describes how to install X1Plus for the first time; to upgrade an existing X1Plus installation, follow the steps in the [X1Plus User Manual](User-Manual).
@@ -81,7 +80,9 @@ If your installation is successful, the printer should load X1Plus.  (It may tak
 
 # Troubleshooting
 
-* If you launch the installer with a slicer running, you will get an error (usually `EADDRINUSE`), and the installer may not be able to detect your printer.  Close the installer, close any slicers that you have running, and then restart the installer.
+* **Slicer or Bambu Handy app interfering.** If you launch the installer with a slicer running, you will get an error (usually `EADDRINUSE`), and the installer may not be able to detect your printer.  Close the installer, close any slicers that you have running, and then restart the installer.
+
+* **Windows Firewall (or other firewall software).** If the installer is not able to discover your device, and you've closed all slicer software, try temporarily disabling any firewall settings on you computer and reopen the installer. Several users running Windows firewall were unable to select their device's IP in the X1Plus installer until they disabled Windows firewall.
 
 * **Incorrect firmware version.** The X1Plus installer only supports installation on Official Rootable Firmware. [Please enroll your printer and install a compatible firmware version](#unlock-your-printer-and-get-your-access-codes).
 
@@ -97,5 +98,3 @@ If your installation is successful, the printer should load X1Plus.  (It may tak
 You can also try and use "WiFi compatibility mode" by clicking the *Install* button on the installer 10 times.
 
 <p align="center"><img src="https://github.com/X1Plus/X1Plus/assets/63362209/ee8f4784-e4c8-494f-8577-ee2493414543" width=45%></p>
-
-<!-- TRANSLATE-README-LANGUAGES-END -->
