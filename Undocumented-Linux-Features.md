@@ -20,4 +20,24 @@ Currently, this feature may not seem very useful. However, it holds potential fo
 If your screen service needs a restart, you may use this command from the SSH console: `/etc/init.d/S99screen_service restart`. This is especially useful after running VNC server or camera debug scripts, as they may stop the screen service.
 
 It is still recommended to reboot your printer after running those scripts to ensure that all scripts are launched in the order they are intended.
-<!-- TRANSLATE-README-LANGUAGES-END -->
+
+
+# Viewing LiDAR camera images
+
+A much simpler method to view your printer's toolhead camera still captures is to edit your "home" background image settings so that it displays one of the .jpg files in /userdata/log/cam/capture/. The printer updates these .jpg files after every LiDAR calibration, and these files are in several categories: reference images, mask of horizontal laser, mask of vertical laser.
+
+To enable this on your device, open `/config/screen/printer.json` and add the following keys to your file:
+
+`"cfw_print_image": "/userdata/log/cam/capture/lightline_15.jpg",`
+
+`"cfw_home_image": "/userdata/log/cam/capture/calib_14.jpg",`
+
+This is what this looks like on the X1 Carbon, with both of these keys saved to printer.json*:
+
+<img width="460" alt="image" src="https://github.com/X1Plus/X1Plus/assets/149451641/97c5665f-342c-472b-8a8d-5640a51ffb43">
+<img width="450" alt="image" src="https://github.com/X1Plus/X1Plus/assets/149451641/fd1126f5-5641-4d8d-91eb-e55b093ec80a">
+
+Home image: calib_14.jpg; Print image: lightline_15.jpg
+
+
+*Note: after saving printer.json, you will need to reboot or restart the screen service to see new imaages load.
