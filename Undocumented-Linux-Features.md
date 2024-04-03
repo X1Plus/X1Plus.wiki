@@ -40,4 +40,4 @@ This is what this looks like on the X1 Carbon, with both of these keys saved to 
 Home image: calib_14.jpg; Print image: lightline_15.jpg
 
 
-*Note: after saving printer.json, you will need to reboot or restart the screen service to see new imaages load.
+*Note: after saving printer.json, you will need to reboot or restart the screen service before images will refresh.
