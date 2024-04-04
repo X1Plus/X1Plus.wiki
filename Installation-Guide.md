@@ -1,6 +1,6 @@
 # X1Plus Install Guide
 
-Welcome to X1Plus!  We're glad to have you aboard.  This document will guide you through installing the X1Plus custom firmware on your Bambu Lab X1 Carbon printer.  This guide describes how to install X1Plus for the first time; to upgrade an existing X1Plus installation, follow the steps in the [X1Plus User Manual](User-Manual).
+Welcome to X1Plus!  We're glad to have you aboard.  This document will guide you through installing X1Plus custom firmware on your Bambu Lab X1 Carbon printer.  This guide describes how to install X1Plus for the first time; to upgrade an existing X1Plus installation, follow the steps in the [X1Plus User Manual](User-Manual).
 
 ## Step by step guide video
 
@@ -8,14 +8,14 @@ Welcome to X1Plus!  We're glad to have you aboard.  This document will guide you
 
 ## Getting started
 
-To start off with, **make sure you have read and understand the [risks associated with installing X1Plus](/X1Plus/X1Plus/wiki#risks)**.<br />
-You should make sure you understand that **X1Plus comes with NO WARRANTY, EXPRESS OR IMPLIED, and is provided entirely as is, with any and all faults**. You are entirely responsible for determing whether its installation and use is right for you.<br />
+To start, **make sure you have read and understand the [risks associated with installing X1Plus](/X1Plus/X1Plus/wiki#risks)**.<br />
+You should make sure you understand that **X1Plus comes with NO WARRANTY, EXPRESS OR IMPLIED, and is provided entirely as is, with any and all faults**. You are entirely responsible for determening whether its installation and use is right for you.<br />
 
 ### Requirements:
 
-* A Bambu Lab X1 Carbon printer that's connected to the Internet.  Bambu Lab X1E is not currently supported by X1Plus.
+* A Bambu Lab X1 Carbon printer connected to the Internet.  Bambu Lab X1E is not currently supported by X1Plus.
 * A MicroSD card, 16GB or larger, FAT32 formatted.  High Endurance or Industrial cards are recommended.
-  * Do note that many operating systems cannot format cards larger than 32GB as FAT32 with their default formatting tools. The easiest way to format your card is to do it on-printer in the OEM firmare.
+  * Do note that many operating systems cannot format cards larger than 32GB as FAT32 with their default formatting tools. You can also format your SD card by booting OEM firmware instead of X1Plus and using the format option in the General tab.
 * The latest [X1Plus Installer software](../releases) for your computer (Windows, Mac, and Linux are supported).
 
 ## Unlock your printer and get your access codes
@@ -43,12 +43,12 @@ You can now proceed to starting the X1Plus installation process.
 * Unpack the installer bundle as appropriate for your computer, and launch the installer binary.  (On macOS, the installer has a code signature, and should launch without trouble.  On Windows, it does not, and you may need to override your system's security settings.)
 * Select your printer, enter the LAN Access Code that you wrote down from above, and then enter the root password that you wrote down from above.  If everything is OK, there will be no red text.
 * If you understand the risks of installing X1Plus, check the "I know installing custom firmware is risky" checkbox.  The screen should look as shown on the right.
-* Click the "Install X1Plus" button.  The firmware install process will begin; it will take a few minutes to copy files to your printer, so be patient.
-* When the installer has copied itself to your printer, it will instruct you to continue the process from your printer's touchscreen.
+* Click the "Install X1Plus" button.  The firmware installation process will begin; it will take a few minutes to copy files to your printer, so be patient.
+* When the installer has copied files to your printer, it will instruct you to continue the process from your printer's touchscreen.
 
 ## Run the on-printer installer
 
-* The X1Plus installation software should start on your printer, and the following screen should display, with information about the version of X1Plus firmware that is being installed.  Make sure that it is as you expect, and then press the green install button at the bottom.
+* The X1Plus installation software should start on your printer, and the following screen should display, with information about the version of X1Plus firmware that is being installed.  Make sure that it displays the same version here as the one you downloaded, and then press the green install button at the bottom.
 
 <p align="center"><img src="images/037c7ee5-cab9-4e37-842e-e21788762c81.png" width=640></p>
 
@@ -70,7 +70,7 @@ You can now proceed to starting the X1Plus installation process.
 
 ## Booting into X1Plus for the first time
 
-After your printer reboots, you should see the following bootloader screen.  At this point you can boot the X1Plus firmware from the SD card (or wait for the timer to count down).  This screen also provides access to the [advanced bootloader menu](User-Manual#bootloader-menu) if you need it in the future.
+After your printer reboots, you should see the following boot screen.  At this point you can boot the X1Plus firmware from the SD card (or wait for the timer to count down).  This screen also provides access to the [advanced boot menu](User-Manual#bootloader-menu) if you need it in the future.
 
 <p align="center"><img src="images/58ee8825-be10-4d89-ae4e-d16539552b85.png" width=640></p>
 
