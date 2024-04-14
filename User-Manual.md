@@ -129,21 +129,16 @@ Python macros: X1Plus comes packaged with Python 3.10, and you can create fairly
 ## Personalization
 
 ### Home Screen, Printing Screen, and Screenlock images:
-You may personalize both the home screen, printing progress screen, and screenlock images by uploading files to your SD card to the default filepaths listed below or to custom filepaths which can be defined in `/config/screen/printer.json`. Custom filepaths will also allow you to display .jpg files in addition to .png files.
+You may personalize both the home screen, printing progress screen, and lockscreen images by uploading files to your SD card to the default filepaths listed below or to custom filepaths which can be defined in `/config/screen/printer.json`. Custom filepaths will also allow you to display .jpg files in addition to .png files.
 
-Home screen image:\
-_Default:_ `/sdcard/x1plus/printers/<serialnumber>/images/home.png`\
-_Custom:_ `"cfw_home_image": "/mnt/sdcard/x1plus/custom.png"`
+| Image    | Default path | Settings key | Properties |
+| -------- | ------- | ------- | ------- |
+| [Home screen](https://raw.githubusercontent.com/wiki/X1Plus/X1Plus/images/318655808-97c5665f-342c-472b-8a8d-5640a51ffb43.png) | `/sdcard/x1plus/printers/<serialnumber>/images/home.png`   | "cfw_home_image" | 750x531 px
+| [Print progress](https://raw.githubusercontent.com/wiki/X1Plus/X1Plus/images/318675893-fd1126f5-5641-4d8d-91eb-e55b093ec80a.png) | `/sdcard/x1plus/printers/<serialnumber>/images/printing.png` | "cfw_print_image" | 479x675 px
+| [Lockscreen](https://raw.githubusercontent.com/wiki/X1Plus/X1Plus/images/322315027-f113c19f-43a6-47cf-8520-3e012ce436fa)    | `/sdcard/x1plus/lockscreen.png`   | "cfw_lockscreen_image"|  750x531 px
 
-Printing progress screen image:\
-_Default:_ `/sdcard/x1plus/printers/<serialnumber>/images/printing.png`\
-_Custom:_ `"cfw_print_image": "/sdcard/x1plus/custom.png"`
 
-Lock screen image:\
-_Default:_ `/sdcard/x1plus/lockscreen.png`\
-_Custom:_  `"cfw_lockscreen_image": "/sdcard/x1plus/custom.png"`
-
-Images with a transparent background are recommended. Aspect ratios are preserved, but if an image with a large filesize is selected, this can create lag in the UI, so it is recommended to scale file sizes down ahead of time. To see an example of how to use the custom image settings, see [Undocumented Linux Features - Viewing LiDAR Camera Images](https://github.com/X1Plus/X1Plus/wiki/Undocumented-Linux-Features#viewing-lidar-camera-images)
+Images are sized to fit, but for the best results use the dimensions provided in the table above. For more instruction on setting custom filepaths for background images, see [Undocumented Linux Features - Viewing LiDAR Camera Images](https://github.com/X1Plus/X1Plus/wiki/Undocumented-Linux-Features#viewing-lidar-camera-images)
 
 ### Lock Screen
 You can also add text and imagery to the X1Plus lock screen, see [*Screen Lock*](#screen-lock)
