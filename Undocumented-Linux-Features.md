@@ -34,9 +34,8 @@ To enable this on your device, open `/config/screen/printer.json` and add the fo
 
 This is what this looks like on the X1 Carbon, with both of these keys saved to printer.json*:
 
-<img src="images/318655808-97c5665f-342c-472b-8a8d-5640a51ffb43.png" width=60%>
-
-<img src="images/318675893-fd1126f5-5641-4d8d-91eb-e55b093ec80a.png" width=60%>
+<img src="images/318655808-97c5665f-342c-472b-8a8d-5640a51ffb43.png" width=50%>
+<img src="images/318675893-fd1126f5-5641-4d8d-91eb-e55b093ec80a.png" width=50%>
 
 
 Home image: calib_14.jpg; Print image: lightline_15.jpg
