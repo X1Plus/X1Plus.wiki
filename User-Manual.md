@@ -132,10 +132,10 @@ Python macros: X1Plus comes packaged with Python 3.10, and you can create fairly
 You may personalize both the home screen, printing progress screen, and lockscreen images by uploading files to your SD card to the default filepaths listed below or to custom filepaths which can be defined in `/config/screen/printer.json`. Custom filepaths will also allow you to display .jpg files in addition to .png files.
 
 | Image    | Default path | Settings key | Properties |
-| -------- | ------- | ------- | ------- |
-| [Home screen](https://raw.githubusercontent.com/wiki/X1Plus/X1Plus/images/318655808-97c5665f-342c-472b-8a8d-5640a51ffb43.png) | `/sdcard/x1plus/printers/<serialnumber>/images/home.png`   | "cfw_home_image" | 750x531 px
-| [Print progress](https://raw.githubusercontent.com/wiki/X1Plus/X1Plus/images/318675893-fd1126f5-5641-4d8d-91eb-e55b093ec80a.png) | `/sdcard/x1plus/printers/<serialnumber>/images/printing.png` | "cfw_print_image" | 479x675 px
-| [Lockscreen](https://raw.githubusercontent.com/wiki/X1Plus/X1Plus/images/322315027-f113c19f-43a6-47cf-8520-3e012ce436fa)    | `/sdcard/x1plus/lockscreen.png`   | "cfw_lockscreen_image"|  750x531 px
+| -------- | ------- | ------- | ------- | 
+| [Home screen](https://raw.githubusercontent.com/wiki/X1Plus/X1Plus/images/318655808-97c5665f-342c-472b-8a8d-5640a51ffb43.png) | `/x1plus/printers/<serialnumber>/images/home.png`   | "cfw_home_image" | 750x531 px |
+| [Print progress](https://raw.githubusercontent.com/wiki/X1Plus/X1Plus/images/318675893-fd1126f5-5641-4d8d-91eb-e55b093ec80a.png) | `/x1plus/printers/<serialnumber>/images/printing.png` | "cfw_print_image" | 479x675 px |
+| [Lockscreen](https://raw.githubusercontent.com/wiki/X1Plus/X1Plus/images/322315027-f113c19f-43a6-47cf-8520-3e012ce436fa.png)    | `/x1plus/lockscreen.png`   | "cfw_lockscreen_image"|  750x531 px |
 
 
 Images are sized to fit, but for the best results use the dimensions provided in the table above. For more instruction on setting custom filepaths for background images, see [Undocumented Linux Features - Viewing LiDAR Camera Images](https://github.com/X1Plus/X1Plus/wiki/Undocumented-Linux-Features#viewing-lidar-camera-images)
