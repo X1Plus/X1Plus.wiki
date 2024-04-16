@@ -165,6 +165,25 @@ Correct time is not critically important on the X1 series of printers, but witho
 
 <img src="images/db2b44bb-21aa-42ec-8cab-ccccf1e97c59.png" width=60%>
 
+## SMB mount support (X1Plus 1.1)
+The AP can access windows fileshares and mount them locally.
+
+SSH to the AP, make a file /mnt/.smbcredentials containing:
+
+username=user
+password=pass
+
+mkdir /mnt/samba
+
+then do
+
+mount.smb3 //windowspc/fileshare /mnt/samba -o credentials=/mnt/.smbcredentials
+
+## Wireguard support (X1Plus 1.1)
+The AP now supports Wireguard, both as a client and as a server. wg and wg-quick are now included in X1Plus.
+
+Information how to configure wireguard can be found here: https://www.wireguard.com/quickstart/
+
 ## Bootloader Menu
 
 <img src="images/b329a34a-8aa9-4284-a0c8-72c6e126ada5.png" width=60%>
