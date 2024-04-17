@@ -182,6 +182,12 @@ mount.smb3 //windowspc/fileshare /mnt/samba -o credentials=/mnt/.smbcredentials
 ## Wireguard support (X1Plus 1.1)
 The AP now supports Wireguard, both as a client and as a server. wg and wg-quick are now included in X1Plus.
 
+Enable wireguard by inserting the kernel module:
+
+```
+insmod /system/lib/modules/wireguard.ko
+```
+
 Information how to configure wireguard can be found here: https://www.wireguard.com/quickstart/
 
 ## Bootloader Menu
