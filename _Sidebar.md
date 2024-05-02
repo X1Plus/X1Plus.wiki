@@ -1,0 +1,1 @@
+[Welcome to X1Plus!](https://github.com/X1Plus/X1Plus/wiki)
