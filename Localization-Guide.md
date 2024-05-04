@@ -8,10 +8,11 @@ https://crowdin.com/project/X1Plus
 
 ## User Interface
 Our language options are available in the same menu as Bambu's language options. Open the tab 'General' and below 'Device' click on 'Language'. 
-<img src="images/localization1.png" width=60%>
+
+<img src="images/localization1.png" width=40%>
 
 ## Adding a new language option to the X1
-Since we have to add new languages manually in the source code, we do not yet have a fully automated workflow for inserting and updating new translations. The best way to contact the X1Plus team about adding a new language is by speaking with the team on Discord or by filing a Github issue. Please provide the following information:
+Because new languages must still be manually added to the UI by modifying code, we do not yet have a fully automated localization workflow. To inquire about updating X1Plus with a new language option, please reach out to the team on Discord or by filing a Github issue. Please provide the following information:
 - Language: Spanish
 - Name: Español
 - Abbreviation: es 
