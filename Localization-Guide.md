@@ -1,6 +1,5 @@
-# Localization
 ## Translating X1Plus
-We added a new feature to X1Plus in version 1.1 that enables us to add new languages to the firmware as well as updating translations from existing language options. In addition to providing full translations of X1Plus, *all* of the user interface of the X1. On top of all of this, translations are provided by the community through Crowdin, a cloud-based localization software with Github integration. 
+We added a new feature to X1Plus in version 1.1 that enables adding new language options as well as updating translations from existing language options. On top of all of this, translations are provided by the community through Crowdin, a cloud-based localization software with Github integration. 
 
 In just a couple of weeks, our users have fully translated our UI in Russian, Japanese, and Spanish! By signing up for an account with Crowdin, anyone can contribute translations in their native language. Please follow the link below to get started:
 
