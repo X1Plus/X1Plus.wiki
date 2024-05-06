@@ -9,3 +9,4 @@ TBD: x1plus command line tool
 * `lockscreen.image`: a string containing an absolute filesystem path to an image file that will be displayed on the lockscreen (i.e., `"/mnt/sdcard/lockscreen.png"`)
 * `homescreen.image`: a string containing an absolute filesystem path to an image file that will be displayed on the home screen while the printer is idle
 * `homescreen.image.printing`: a string containing an absolute filesystem path to an image file that will be displayed on the home screen while the printer is either printing or has a HMS alert active
+* `homescreen.graph.enabled`: replaces the home screen logo with a Klipperscreen-style graph if present
