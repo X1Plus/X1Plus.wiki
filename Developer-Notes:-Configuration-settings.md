@@ -4,6 +4,11 @@ TBD: x1plus command line tool
 
 # Current `settings.json` keys
 
+* `boot.quick_boot`: a bool, if true will skip the kexec ui at boot if no new .x1p is on the sdcard.
+* `boot.dump_emmc`: a bool, if true will dump the device emmc to sdcard at x1plus/printers/SDEVICE_SN/emmc.bin. Only dumps if an existing dump doesnt exist, and there's enough free space.
+* `boot.sdcard_syslog`: a bool, if true enables syslog to the sdcard, which will be in a folder called log
+* `boot.perf_log`: a bool, if true enables logging performance and memory info to the sdcard at x1plus/printers/SDEVICE_SN/logs/perf_log.txt
+* `ota.enable`: a bool, set to true to enable checking for X1Plus OTA updates (not implemented yet!)
 * `lockscreen.passcode`: a string containing a numeric passcode
 * `lockscreen.mode`: an integer, 0 for screen saver only, 1 for slide to unlock, 2 for passcode
 * `lockscreen.image`: a string containing an absolute filesystem path to an image file that will be displayed on the lockscreen (i.e., `"/mnt/sdcard/lockscreen.png"`)
