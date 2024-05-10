@@ -73,6 +73,8 @@ $ make install DESTDIR=$HOME/bambu/osrel/root/
 [...]
 $ patchelf --add-rpath /opt/python/lib $HOME/bambu/osrel/root/opt/python/bin/python3.12
 $ patchelf --add-rpath /opt/python/lib $HOME/bambu/osrel/root/opt/python/lib/python3.12/lib-dynload/*
+$ patchelf --add-rpath /userdata/x1plus/lib $HOME/bambu/osrel/root/opt/python/bin/python3.12
+$ patchelf --add-rpath /userdata/x1plus/lib $HOME/bambu/osrel/root/opt/python/lib/python3.12/lib-dynload/*
 ```
 
 Build other things we need.
