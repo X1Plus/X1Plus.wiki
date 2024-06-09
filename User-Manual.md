@@ -1,4 +1,4 @@
-Your new community enhanced experience for X1 and X1C printers
+Your new community enhanced experience for X1 and X1 Carbon printers
 
 <img src="images/a9165ae5-4e8b-4ee2-8bcc-b02ee74d3ed9.png" width=60%>
 
@@ -12,10 +12,10 @@ The .x1p files for all official releases of X1Plus can be found [here](https://g
 X1Plus upgrade files are provided in .x1p format (eg. *1.0.x1p* ) and can simply be copied to the root of your micro SD card (ideally via FTP/SFTP) and then on reboot, select "Startup Options", then "Start X1Plus installer", and select the appropriate file version from the drop-down menu.<br />
 New .x1p versions can be found [here](https://github.com/X1Plus/X1Plus/releases)
 ### Automatic upgrades (v2.0+)
-OTA updates are a new feature available in version 2.0 of X1Plus. X1Plus will now check for updates in the background, and if an upgrade is available, it will ask you if you want to download the .x1p file. Please see the documentation on [OTA updates](https://github.com/X1Plus/X1Plus/wiki/User-Manual/ota-updates) for more details about this feature. 
+"Over-the-Air" (OTA) updates are a new feature available in version 2.0 of X1Plus. X1Plus will now check for updates in the background, and if an upgrade is available, it will ask you if you want to download the .x1p file. Please see the documentation on [OTA updates](https://github.com/X1Plus/X1Plus/wiki/User-Manual/ota-updates) for more details about this feature. 
 
 ## Removing X1Plus
-To remove X1Plus from the X1C, simply open OEM firmware and install an OEM update. First, power cycle the device and from the startup options menu, select the option to boot into OEM firmware ('Start built-in firmware unmodified'). Next select to downgrade the device from Bambu Handy, or if prompted to update on the touchscreen, accept the dialog and wait for the printer to reboot. If your device now boots directly into OEM firmware instead of displaying the startup dialog, you have successfully removed X1Plus.
+To remove X1Plus from the X1 Carbon, simply open OEM firmware and install an OEM update. First, power cycle the device and from the startup options menu, select the option to boot into OEM firmware ('Start built-in firmware unmodified'). Next select to downgrade the device from Bambu Handy, or if prompted to update on the touchscreen, accept the dialog and wait for the printer to reboot. If your device now boots directly into OEM firmware instead of displaying the startup dialog, you have successfully removed X1Plus.
 
 
 ## SD Card Handling
@@ -28,7 +28,7 @@ Due to reliability issues with micro SD cards (uncommon, but we have seen a hand
 
 # OEM Features and OEM User Guide
 Due to minor changes to OEM features, our documentation here may overlap or vary slightly from Bambu's OEM documentation, but for reference that's available [here](https://wiki.bambulab.com/en/x1/manual).
-We would recommend still reading the guides and documentation from Bambu Lab even if you plan to run CFW full time. Features which do not really differ from OEM firmware are not mentioned in this guide.
+We would recommend still reading the guides and documentation from Bambu Lab even if you plan to run custom firmware full time. Features which do not really differ from OEM firmware are not mentioned in this guide.
 
 # X1Plus Features
 ## Settings -> General
@@ -40,7 +40,7 @@ We would recommend still reading the guides and documentation from Bambu Lab eve
 - Network: LAN
   - Printer connections are restricted to LAN by software-based permission checks performed internally within the firmware.
 - Network: LAN + shield
-  - An enhancement to LAN mode that uses linux iptables to block outbound connections from the printer. Outbound UDP (for example, DNS, NTP and SSDP) and outbound ICMP are not blocked. The purpose behind this enhancement is to block outbound connections at the OS level, so even software bugs or malware would not be able to establish outbound connections.
+  - An enhancement to LAN mode that uses Linux iptables to block outbound connections from the printer. Outbound UDP (for example, DNS, NTP and SSDP) and outbound ICMP are not blocked. The purpose behind this enhancement is to block outbound connections at the OS level, so even software bugs or malware would not be able to establish outbound connections.
 
 ### General -> Firmware Version
 In this screen you can see all of the firmware versions for individual components of the machine. You can tap on each item for more information and to see the hardware revision for that component (if applicable).
@@ -66,17 +66,18 @@ The screen lock provides a low-security anti-tamper option for curious hands, pu
 
 <img src="images/77ed4ca1-2b79-4485-be08-4156a82ef288.png" width=60%>
 
-### General -> LAN Access
-This screen provides configuration for your printer's local network features including SSH, RTSP, and VNC. 
-- LAN Access code: an 8 character alphanumeric code for connecting the X1C with the slicer in LAN mode. This is also the password for local MQTT.
+### General -> LAN Access (2.0+)
+
+This screen, introduced in X1Plus 2.0, provides configuration for your printer's local network features including SSH, RTSP, and VNC. 
+- LAN Access code: an 8 character alphanumeric code for connecting the X1 with the slicer in LAN mode. This is also the password for local MQTT.
 - RTSP server: enable/disable LAN only live view mode
-- VNC server: enable/disable VNC server. This feature allows you to remotely access and control your X1C from a VNC client running on another device
-- SSH server: enable/disable SSH. This feature allows you to enter commands with root access
+- VNC server: enable/disable VNC server. This feature allows you to remotely access and control your X1 from a VNC client running on another device.
+- SSH server: enable/disable SSH. The SSH server allows you to get a root shell on your printer.  Be very careful when connected to your printer over SSH, and do not enter commands into a root console unless you are absolutely certain of what you are doing: a root console provides access with which it is possible to irreparably damage your AP board!
 <img width="500" alt="image" src="https://github.com/X1Plus/X1Plus/assets/149451641/1a2afcad-d168-45e9-82b7-f6c7644d7fb9">
 
 
 ### General -> WiFi Driver
-This option allows you to toggle the WiFi driver that's loaded at startup. By default, X1Plus loads an updated WiFi driver from the OEM version. It is not recommended to change this setting unless you are experiencing WiFi issues. 
+This option allows you to toggle the WiFi driver that's loaded at startup. By default, X1Plus loads an updated WiFi driver that should improve compatibility over the OEM firmware's WiFi driver.  Most users should not have to change this setting; if changing this setting makes a difference in your printer's WiFi behavior, please file an [issue](https://github.com/X1Plus/X1Plus/issues) so that we're aware.
 
 ## Settings -> Tools
 <img src="images/5522d8eb-efe9-4f2d-a043-3f5964dcaaa8.png" width=60%>
@@ -137,7 +138,8 @@ You can adjust each of these settings, and the changes to the defined actions ta
 
 ## Personalization
 
-### Home Screen, Printing Screen, and Screenlock images (versions 1.0 and 1.1 only!):
+### Home Screen, Printing Screen, and Screenlock images (for versions 1.0 and 1.1 only!):
+
 You may personalize both the home screen, printing progress screen, and lockscreen images by uploading files to your SD card to the default filepaths listed below or to custom filepaths which can be defined in `/config/screen/printer.json`. Custom filepaths will also allow you to display .jpg files in addition to .png files.
 
 | Image    | Default path | Settings key | Properties |
@@ -149,23 +151,52 @@ You may personalize both the home screen, printing progress screen, and lockscre
 
 Images are sized to fit, but for the best results use the dimensions provided in the table above. For more instruction on setting custom filepaths for background images, see [Undocumented Linux Features - Viewing LiDAR Camera Images](https://github.com/X1Plus/X1Plus/wiki/Undocumented-Linux-Features#viewing-lidar-camera-images)
 
+### Home Screen, Printing Screen, and Screenlock images (for versions 2.0 and above):
+
+You may personalize both the home screen, printing progress screen, and lockscreen images by uploading files to your SD card to the default filepaths listed below or to custom filepaths which can be defined using the `x1plus settings` configuration tool. Custom filepaths will also allow you to display .jpg files in addition to .png files.
+
+| Image    | Default path | Settings key | Properties |
+| -------- | ------- | ------- | ------- | 
+| [Home screen](https://raw.githubusercontent.com/wiki/X1Plus/X1Plus/images/318655808-97c5665f-342c-472b-8a8d-5640a51ffb43.png) | `/x1plus/printers/<serialnumber>/images/home.png`   | "homescreen.image" | 750x531 px |
+| [Print progress](https://raw.githubusercontent.com/wiki/X1Plus/X1Plus/images/318675893-fd1126f5-5641-4d8d-91eb-e55b093ec80a.png) | `/x1plus/printers/<serialnumber>/images/printing.png` | "homescreen.image.printing" | 479x675 px |
+| [Lockscreen](https://raw.githubusercontent.com/wiki/X1Plus/X1Plus/images/322315027-f113c19f-43a6-47cf-8520-3e012ce436fa.png)    | `/x1plus/lockscreen.png`   | "lockscreen.image" |  750x531 px |
+
+Images are sized to fit, but for the best results use the dimensions provided in the table above. For more instruction on setting custom filepaths for background images, see [Undocumented Linux Features - Viewing LiDAR Camera Images](https://github.com/X1Plus/X1Plus/wiki/Undocumented-Linux-Features#viewing-lidar-camera-images)
+
+
 ### Lock Screen
 You can also add text and imagery to the X1Plus lock screen, see [*Screen Lock*](#screen-lock)
 
 # Advanced Features
-## Quick Boot
+
+## Quick Boot (versions 1.0, 1.1)
+
 If you want to skip the X1Plus boot prompt during startup and boot right into X1Plus, you can enable this by placing an empty file with the name "quick-boot" (minus quotes) in the directory x1plus/printers/\<serialnumber>/ on the SD card. Upon bootup, if no new .x1p update files are found on the root of the SD card, the printer will boot right into X1Plus. Note that if uninstalled .x1p files are found on the root of the SD card, you will be shown the normal startup menu.
 
-## eMMC backup
+## Quick Boot (versions 2.0 and up)
+
+If you want to skip the X1Plus boot prompt during startup and boot right into X1Plus, you can enable this by running the command `x1plus settings set boot.quick_boot true`. Upon bootup, if no new .x1p update files are found on the root of the SD card, the printer will boot right into X1Plus. Note that if uninstalled .x1p files are found on the root of the SD card, you will be shown the normal startup menu.
+
+## eMMC backup (versions 1.1 and 1.2)
+
 You can backup the contents of your emmc to SD card by placing an empty file with the name “dump-emmc” (minus quotes) in the directory x1plus/printers/\<serialnumber>/ on the SD card. Upon bootup, the emmc will be backed up to a file named emmc.bin in the same directory. Approximately 3.7gb of free space on the SD card will be required and the process will take 5-10 minutes. The idea with an emmc backup is that tools may be developed in the future to allow even severely bricked printers to be recovered using an emmc backup image.
 
-## VNC control
+## eMMC backup (versions 2.0 and up)
+
+You can backup the contents of your emmc to SD card by running the command `x1plus settings set boot.dump_emmc true; reboot`. Upon reboot, the emmc will be backed up to a file named emmc.bin in the same directory. Approximately 3.7gb of free space on the SD card will be required and the process will take 5-10 minutes. The idea with an emmc backup is that tools may be developed in the future to allow even severely bricked printers to be recovered using an emmc backup image.
+
+## VNC control (versions 1.1 and 1.2)
 VNC control of your printer permits remote control of functions that are only accessible via the printer's screen. You can also take screenshots of UI elements or faults using this method.
 SSH login to the printer and run the script 
 ` /usr/bin/start_bbl_screen_vnc.sh ` and you can connect to the printer with a VNC client on the default port 5900. Screen responsiveness will be relatively slow due to the slow wifi speed, although this is still improved compared to stock firmware.
 
 <img src="images/08239947-6ee3-413d-a6ac-6ae1331791c2.png" width=60%>
 
+## VNC control (version 2.0 and up)
+
+In version 2.0, VNC control was rewritten to be able to run simultaneously with on-printer display.  Simply enable the VNC server from the LAN Access menu, and then connect to the printer with a VNC client on the default port, 5900.  The password will default to be the same as your Access Code.
+
+Display performance will be somewhat slower while a VNC client is connected.  There should be no performance impact if a VNC client is not connected.
 
 ## Custom NTP Time Server
 X1Plus will accept and use NTP time servers provided to it via DHCP option 42.
@@ -174,7 +205,7 @@ Correct time is not critically important on the X1 series of printers, but witho
 
 <img src="images/db2b44bb-21aa-42ec-8cab-ccccf1e97c59.png" width=60%>
 
-## SMB mount support (X1Plus 1.1)
+## SMB mount support (X1Plus 1.1 and up)
 The AP can access windows fileshares and mount them locally.
 
 SSH to the AP, make a file /mnt/.smbcredentials containing:
@@ -188,7 +219,7 @@ then do
 
 mount.smb3 //windowspc/fileshare /mnt/samba -o credentials=/mnt/.smbcredentials
 
-## Wireguard support (X1Plus 1.1)
+## Wireguard support (X1Plus 1.1 and up)
 The AP now supports Wireguard, both as a client and as a server. wg and wg-quick are now included in X1Plus.
 
 Enable wireguard by inserting the kernel module:
@@ -217,7 +248,7 @@ Information how to configure wireguard can be found here: https://www.wireguard.
 <img src="images/aaa2f0a7-a4ff-4a2b-8ca9-d120e7622cb1.png" width=60%>
 
 - Emergency Recovery Console
-  - Starts up a number of features (ssh, serial console, etc) intended to allow troubleshooting and repair of a broken X1Plus bootloader. EXTREMELY DANGEROUS! It is very easy to permanently brick your printer using the recovery console.
+  - Starts up a number of features (ssh, serial console, etc) intended to allow troubleshooting and repair of a broken X1Plus bootloader. EXTREMELY DANGEROUS! It is very possible to permanently brick your printer using the recovery console.
 
 <img src="images/28be6201-faf4-42f2-9938-b8806350fe45.png" width=60%>
 
