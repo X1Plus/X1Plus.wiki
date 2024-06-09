@@ -169,7 +169,7 @@ Images are sized to fit, but for the best results use the dimensions provided in
 
 ### Home Screen, Printing Screen, and Screenlock images (for versions 2.0 and above):
 
-You may personalize both the home screen, printing progress screen, and lockscreen images by uploading files to your SD card to the default filepaths listed below or to custom filepaths which can be defined using the `x1plus settings` configuration tool. Custom filepaths will also allow you to display .jpg files in addition to .png files.
+You may personalize both the home screen, printing progress screen, and lockscreen images by uploading files to your SD card to the default filepaths listed below or to custom filepaths which can be defined [using the `x1plus settings` configuration tool](https://github.com/X1Plus/X1Plus/wiki/Configuration-settings). Custom filepaths will also allow you to display .jpg files in addition to .png files.
 
 | Image    | Default path | Settings key | Properties |
 | -------- | ------- | ------- | ------- | 
@@ -287,3 +287,7 @@ You can bypass the bootloader and boot straight into OEM firmware by holding dow
 buttons while powering on the printer. You may release the buttons once the printer interior lighting turns on.
 
 Bypassing the bootloader can be useful if your X1Plus installation becomes corrupt for some reason.
+
+## Managing X1Plus from the command line (version 2.0+)
+
+Version 2.0 of X1Plus introduced the `x1plusd` settings system, which is managed by the `x1plus` command line tool.  For more information on configuration settings that are accessible through `x1plus settings`, see the [configuration settings wiki page](https://github.com/X1Plus/X1Plus/wiki/Configuration-settings).
