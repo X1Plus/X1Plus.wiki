@@ -12,7 +12,7 @@ The .x1p files for all official releases of X1Plus can be found [here](https://g
 X1Plus upgrade files are provided in .x1p format (eg. *1.0.x1p* ) and can simply be copied to the root of your micro SD card (ideally via FTP/SFTP) and then on reboot, select "Startup Options", then "Start X1Plus installer", and select the appropriate file version from the drop-down menu.<br />
 New .x1p versions can be found [here](https://github.com/X1Plus/X1Plus/releases)
 ### Automatic upgrades (v2.0+)
-"Over-the-Air" (OTA) updates are a new feature available in version 2.0 of X1Plus. X1Plus will now check for updates in the background, and if an upgrade is available, it will ask you if you want to download the .x1p file. Please see the documentation on [OTA updates](https://github.com/X1Plus/X1Plus/wiki/User-Manual/ota-updates) for more details about this feature. 
+"Over-the-Air" (OTA) updates are a new feature available in version 2.0 of X1Plus. X1Plus will now check for updates in the background, and if an upgrade is available, it will ask you if you want to download the .x1p file. Please see the documentation on [OTA updates](https://github.com/X1Plus/X1Plus/wiki/User-Manual#over-the-air-updates-version-20-and-up) for more details about this feature. 
 
 ## Removing X1Plus
 To remove X1Plus from the X1 Carbon, simply open OEM firmware and install an OEM update. First, power cycle the device and from the startup options menu, select the option to boot into OEM firmware ('Start built-in firmware unmodified'). Next select to downgrade the device from Bambu Handy, or if prompted to update on the touchscreen, accept the dialog and wait for the printer to reboot. If your device now boots directly into OEM firmware instead of displaying the startup dialog, you have successfully removed X1Plus.
@@ -51,15 +51,15 @@ In this screen you can see all of the firmware versions for individual component
 
 In version 2.0, X1Plus introduced over-the-air updates, which can allow your printer to update itself to the latest version of X1Plus without manually copying `.x1p` files around.  To access the over-the-air updater, select "X1Plus Version" in the Firmware Version menu.  If your printer is up to date, you will see a message that looks like the following:
 
-![image](https://github.com/X1Plus/X1Plus/assets/87427/1fa4fb35-e5fc-4dd2-80da-2646e125cc6b)
+<img width="500" src="https://github.com/X1Plus/X1Plus/assets/87427/1fa4fb35-e5fc-4dd2-80da-2646e125cc6b">
 
 If an update is available, you will see a message that looks like the following:
 
-![image](https://github.com/X1Plus/X1Plus/assets/87427/4d1a4e5c-fb34-4d98-9a43-9b3ab88c0349)
+<img width="500" src="https://github.com/X1Plus/X1Plus/assets/87427/4d1a4e5c-fb34-4d98-9a43-9b3ab88c0349">
 
 We recommend that you let X1Plus download the updated base firmware.  The option to not download base firmware exists for users that do not want their printers to connect directly to Bambu Lab servers.  If you do not download the base firmware or otherwise place it on your SD card, the X1Plus update itself will prompt you to download it at that time; if you do not, the X1Plus update will fail, and your printer will not be updated.  If the update is ready to install, then a message that looks like the following will appear:
 
-![image](https://github.com/X1Plus/X1Plus/assets/87427/06ba91f5-36b3-415c-ac8a-64cb97a2c6f5)
+<img width="500" src="https://github.com/X1Plus/X1Plus/assets/87427/06ba91f5-36b3-415c-ac8a-64cb97a2c6f5">
 
 Pressing "Install update" will reboot your printer and start the update process.
 
