@@ -4,34 +4,36 @@ Your new community enhanced experience for X1 and X1C printers
 
 
 # Important Information
-## Upgrading X1Plus
-Following initial install of X1Plus, if you wish to continue to use custom firmware, never use the OEM firmware or Bambu Handy to upgrade or downgrade your firmware.
-If you ever use the OEM firmware or Bambu Handy to perform future upgrades or downgrades on your printer then it may be possible for the manufacturer to stop installation of custom firmware. Only perform upgrades in the ways recommended below:
-### .x1p upgrade method
+## Maintaining X1Plus
+Once you have installed X1Plus, your device will by default attempt to boot from the SD card where X1Plus is installed. If unable to boot from the SD card, you will be prompted to prepare a fresh installation of X1Plus or use the boot options to load OEM firmware. 
+## X1Plus upgrades
+The .x1p files for all official releases of X1Plus can be found [here](https://github.com/X1Plus/X1Plus/releases). The .x1p files for individual commits or PRs for X1Plus can be found under [Actions](https://github.com/X1Plus/X1Plus/actions), however these are experimental and potentially unstable builds. 
+### Manual upgrades
 X1Plus upgrade files are provided in .x1p format (eg. *1.0.x1p* ) and can simply be copied to the root of your micro SD card (ideally via FTP/SFTP) and then on reboot, select "Startup Options", then "Start X1Plus installer", and select the appropriate file version from the drop-down menu.<br />
 New .x1p versions can be found [here](https://github.com/X1Plus/X1Plus/releases)
+### Automatic upgrades (v2.0+)
+OTA updates are a new feature available in version 2.0 of X1Plus. X1Plus will now check for updates in the background, and if an upgrade is available, it will ask you if you want to download the .x1p file. Please see the documentation on [OTA updates](https://github.com/X1Plus/X1Plus/wiki/User-Manual/ota-updates) for more details about this feature. 
 
-### Desktop installer
-Similar to the initial install of X1Plus, it will soon be possible to use a desktop installer to update to the latest version.
+## Removing X1Plus
+To remove X1Plus from the X1C, simply open OEM firmware and install an OEM update. First, power cycle the device and from the startup options menu, select the option to boot into OEM firmware ('Start built-in firmware unmodified'). Next select to downgrade the device from Bambu Handy, or if prompted to update on the touchscreen, accept the dialog and wait for the printer to reboot. If your device now boots directly into OEM firmware instead of displaying the startup dialog, you have successfully removed X1Plus.
+
 
 ## SD Card Handling
 X1Plus runs directly off your micro SD card. When booted into X1Plus, never remove your micro SD card. The SD “Format” button in the UI has been removed from X1Plus so you do not inadvertently wipe your running X1Plus install!
 
-If your normal printing workflow involves removing the micro SD card to transfer files to your printer, we'd recommend using FTP/SFTP instead, or only transferring files while your printer is powered off.
+If your normal printing workflow involves removing the micro SD card to transfer files to your printer, we'd recommend using FTP/SFTP instead, or only transferring files while your printer is powered off. If you are having issues with incomplete or corrupt file transfers, try running the command `sync /sdcard/` after the file transfer. Alternatively, you can use `wget` to download the upgrade directly to your SD card.
 
 ### Consider keeping several SD card installs of X1Plus around
-As anyone used to using Raspberry Pis knows, micro SD cards are not always particularly reliable and can sometimes fail with no little notice, or in weird ways. You can mitigate against these issues by using high endurance or industrial cards, but it may be prudent to have more than one card with X1Plus installed on it.
-
+Due to reliability issues with micro SD cards (uncommon, but we have seen a handful of such issues), we recommend installing X1Plus on more than one SD card. You can also manage different versions or backups of X1Plus this way - currently only one version per SD card. To create a new bootable SD card, format an SD card and transfer to it the .x1p file you wish to install. Put the SD card in your printer and run the on screen installer. 
 
 # OEM Features and OEM User Guide
 Due to minor changes to OEM features, our documentation here may overlap or vary slightly from Bambu's OEM documentation, but for reference that's available [here](https://wiki.bambulab.com/en/x1/manual).
 We would recommend still reading the guides and documentation from Bambu Lab even if you plan to run CFW full time. Features which do not really differ from OEM firmware are not mentioned in this guide.
 
 # X1Plus Features
-## Settings - General
-<img src="images/dad43b9f-4709-4e97-be73-9c04781d24f0.png" width=60%>
+## Settings -> General
+<img width="500" alt="image" src="https://github.com/X1Plus/X1Plus/assets/149451641/3a38d81b-d15c-4a6b-b557-0f3fa8f98960">
 
-On this page, there are a number of quality of life improvements made to the OEM firmware.
 ### Network Section
 - Network: Bambu Cloud
   - Printer has full access to the internet + bambu cloud. All outbound connections are allowed.
@@ -40,17 +42,12 @@ On this page, there are a number of quality of life improvements made to the OEM
 - Network: LAN + shield
   - An enhancement to LAN mode that uses linux iptables to block outbound connections from the printer. Outbound UDP (for example, DNS, NTP and SSDP) and outbound ICMP are not blocked. The purpose behind this enhancement is to block outbound connections at the OS level, so even software bugs or malware would not be able to establish outbound connections.
 
-### Enable SSH Server
-This is used to toggle the SSH server as well as rotate the SSH password. The 	user for SSH is ‘root’. The SSH server is disabled by default.
-
-### Firmware Version
+### General -> Firmware Version
 In this screen you can see all of the firmware versions for individual components of the machine. You can tap on each item for more information and to see the hardware revision for that component (if applicable).
 
 <img src="images/53cd32f8-6164-43a9-a113-1288664ec6ea.png" width=60%>
 
-### Screen Lock
-<img src="images/8d9563e6-6983-49a9-b078-eeb16ca2638c.png" width=60%>
-
+### General -> Screen Lock
 The screen lock provides a low-security anti-tamper option for curious hands, public spaces etc.
 - Screen Saver Only
   - Provides simply a screensaver, similar to stock
@@ -61,16 +58,30 @@ The screen lock provides a low-security anti-tamper option for curious hands, pu
   - Once you've set a passcode, you can unset it by clicking to set it again and not entering a code.
   - If you ever forget your screen lock passcode, you can reset it using the ‘Reset X1Plus settings’ in the bootloader menu.
 
-### Device Info
+<img src="images/8d9563e6-6983-49a9-b078-eeb16ca2638c.png" width=60%>
+
+### General -> Device Info
 - In here you can see various statistics for your printer and AMS units (if attached). This data can be helpful when determining when to replace the consumables within your AMS.
 - You can also tell your printer that you've lubricated your lead screws (even if you haven't and you're called Joel)
 
 <img src="images/77ed4ca1-2b79-4485-be08-4156a82ef288.png" width=60%>
 
-## Settings - Tools
+### General -> LAN Access
+This screen provides configuration for your printer's local network features including SSH, RTSP, and VNC. 
+- LAN Access code: an 8 character alphanumeric code for connecting the X1C with the slicer in LAN mode. This is also the password for local MQTT.
+- RTSP server: enable/disable LAN only live view mode
+- VNC server: enable/disable VNC server. This feature allows you to remotely access and control your X1C from a VNC client running on another device
+- SSH server: enable/disable SSH. This feature allows you to enter commands with root access
+<img width="500" alt="image" src="https://github.com/X1Plus/X1Plus/assets/149451641/1a2afcad-d168-45e9-82b7-f6c7644d7fb9">
+
+
+### General -> WiFi Driver
+This option allows you to toggle the WiFi driver that's loaded at startup. By default, X1Plus loads an updated WiFi driver from the OEM version. It is not recommended to change this setting unless you are experiencing WiFi issues. 
+
+## Settings -> Tools
 <img src="images/5522d8eb-efe9-4f2d-a043-3f5964dcaaa8.png" width=60%>
 
-### Bed Mesh Calibration
+### Tools -> Bed Mesh Calibration
 On this page you can run a bed mesh calibration routine (in a similar manner to you can on OEM firmware before a print), but you can also then visualise the measured data to assist with tramming or to establish whether there your bed is warped.
 If this routine shows that your bed is out of tram, you can run the guided tramming routine to level correct this. This may be needed after the replacement of a heatbed sensor, or a complete bed.
 
@@ -80,14 +91,14 @@ If this routine shows that your bed is out of tram, you can run the guided tramm
 <img src="images/89da33a5-20be-4f35-9445-8dd1abfd126d.png" width=60%>
 
 
-### Vibration Compensation
+### Tools -> Vibration Compensation
 The Vibration Compensation (also known as input shaper) is used to identify resonant frequencies in the printer’s motion system and apply a shaped output of the printers movements in order to reduce ‘ghosting’ on prints. Calibration is done automatically and the data is exported and viewed as a graph. Major shifts in resonant frequencies without relocation can indicate that your printer requires maintenance. The compensation routine within the custom firmware uses a slightly altered frequency range vs stock firmware because this altered range appears to result in a greater calibration success rate.
 
 <img src="images/2bab5c48-c819-4cf1-a5e6-1fe5b81dbba4.png" width=60%>
 
 <img src="images/9adca155-c337-465d-8bff-abb663eb1784.png" width=60%>
 
-### On-Screen Console
+### Tools -> On-Screen Console
 This is a built-in terminal providing root shell access to the printer via on-screen keyboard, as well as a console for sending live G-Code commands.
 As all shell commands are sent as root, it's quite easy to cause irrecoverable damage to the printer firmware, so be very careful.
 
@@ -96,10 +107,10 @@ As all shell commands are sent as root, it's quite easy to cause irrecoverable d
 <img src="images/1f45797a-5b56-44e7-a3cb-044fc2b2a612.png" width=60%>
 
 
-## Tools -> Hardware
+## Hardware
 <img src="images/6f17d566-b424-4aee-9767-bfaab71ca8af.png" width=60%>
 
-### Interface - Buttons
+### Hardware -> Interface
 Here you can re-map the physical buttons on the top of the printer to perform custom actions. 
 
 Two actions for each button can be saved, and the duration of the button press determines which action is executed. A short button press is detected when the duration of pressing the power/estop buttons is under 850 milliseconds, and a long press is any button press longer than 850 milliseconds.
@@ -121,13 +132,12 @@ You can adjust each of these settings, and the changes to the defined actions ta
 - **Pause print**: if the printer is printing, it will pause it. If it's paused, pressing the button again will resume your print.
 - **Abort print**: cancel an active print. Unlike on stock firmware, this will cancel without needing to accept a touchscreen prompt
 - **Toggle LCD:** Same function as on stock firmware, however this feature can also be used to toggle the device passcode. Rather than waiting for the timer, you can enable this feature and lock the printer with either the estop or power buttons. 
-
-Python macros: X1Plus comes packaged with Python 3.10, and you can create fairly complex gcode macros with this. The executable is located in `/opt/python/bin/python3` and you can find a sample Python macro in `/usr/etc/macros/preheat.py` in which the user can specify a set temperature for the chamber. This script is a good example of how you can control Gcode, run a background process, logging data, and publish DDS messages. We hope this will allow more users to contribute to this project, and we hope this will evolve into a plugin system. 
+- **Ignore:** e-stop and power buttons will perform no actions at all.
 
 
 ## Personalization
 
-### Home Screen, Printing Screen, and Screenlock images:
+### Home Screen, Printing Screen, and Screenlock images (versions 1.0 and 1.1 only!):
 You may personalize both the home screen, printing progress screen, and lockscreen images by uploading files to your SD card to the default filepaths listed below or to custom filepaths which can be defined in `/config/screen/printer.json`. Custom filepaths will also allow you to display .jpg files in addition to .png files.
 
 | Image    | Default path | Settings key | Properties |
