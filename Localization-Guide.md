@@ -1,14 +1,13 @@
 ## Translating X1Plus
 We added a new feature to X1Plus in version 1.1 that enables adding new language options as well as updating translations from existing language options. On top of all of this, translations are provided by the community through Crowdin, a cloud-based localization software with Github integration. 
 
-In just a couple of weeks, our users have fully translated our UI in Russian, Japanese, and Spanish! By signing up for an account with Crowdin, anyone can contribute translations in their native language. Please follow the link below to get started:
+In just a couple of weeks, our users have fully translated our UI in Russian, Japanese, Portuguese, Turkish and Spanish! By signing up for an account with Crowdin, anyone can contribute translations in their native language. Please follow the link below to get started:
 
 https://crowdin.com/project/X1Plus
 
 ## User Interface
 Our language options are available in the same menu as Bambu's language options. Open the tab 'General' and below 'Device' click on 'Language'. 
-
-<img src="images/localization1.png" width=40%>
+<img width="380" alt="image" src="https://github.com/X1Plus/X1Plus/assets/149451641/421403d8-4e45-4b8e-93bb-2c6ef930924d">
 
 ## Adding a new language option to the X1
 Because new languages must still be manually added to the UI by modifying code, we do not yet have a fully automated localization workflow. To inquire about updating X1Plus with a new language option, please reach out to the X1Plus team on Discord or Github. The minimum requirement for adding a new language to the UI is that at least 90% of the strings in `base.ts` are translated and approved (see below). 
