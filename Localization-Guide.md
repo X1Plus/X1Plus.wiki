@@ -7,6 +7,7 @@ https://crowdin.com/project/X1Plus
 
 ## User Interface
 Our language options are available in the same menu as Bambu's language options. Open the tab 'General' and below 'Device' click on 'Language'. 
+
 <img width="380" alt="image" src="https://github.com/X1Plus/X1Plus/assets/149451641/421403d8-4e45-4b8e-93bb-2c6ef930924d">
 
 ## Adding a new language option to the X1
