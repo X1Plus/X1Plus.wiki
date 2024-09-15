@@ -185,6 +185,26 @@ You can also add text and imagery to the X1Plus lock screen, see [*Screen Lock*]
 
 # Advanced Features
 
+## Command line interface (versions 2.0 and up)
+X1Plus offers a CLI for several of its features including settings and the OTA updater. As a disclaimer, this feature is recommended for experienced users who are aware of the risks involved. Once you enable SSH under settings and log in with an SSH client or terminal, you will now be able to use the following X1Plus CLI commands:
+### `x1plus settings`
+1) Get all settings: `x1plus settings get *`
+2) Set setting: `x1plus settings set vnc.password lol`
+3) Get setting: `x1plus settings get vnc.password`
+4) Clear setting: `x1plus settings set vnc.password`
+
+### `x1plus ota`
+1) Get updater status: `x1plus ota status`
+<img width="348" alt="image" src="https://github.com/user-attachments/assets/20127314-bd5f-4b9b-acd7-d26be4130262">
+
+
+2) Check for an X1Plus update: `x1plus ota check`
+3) Download an available update: `x1plus ota download`
+<img width="379" alt="image" src="https://github.com/user-attachments/assets/02dd5ff3-5235-432c-a44e-6287c2d3990e">
+
+4) Update X1Plus: `x1plus ota update` 
+
+
 ## Quick Boot (versions 1.0, 1.1)
 
 If you want to skip the X1Plus boot prompt during startup and boot right into X1Plus, you can enable this by placing an empty file with the name "quick-boot" (minus quotes) in the directory x1plus/printers/\<serialnumber>/ on the SD card. Upon bootup, if no new .x1p update files are found on the root of the SD card, the printer will boot right into X1Plus. Note that if uninstalled .x1p files are found on the root of the SD card, you will be shown the normal startup menu.
