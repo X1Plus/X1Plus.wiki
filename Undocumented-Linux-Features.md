@@ -21,18 +21,36 @@ If your screen service needs a restart, you may use this command from the SSH co
 
 It is still recommended to reboot your printer after running those scripts to ensure that all scripts are launched in the order they are intended.
 
+# Capturing camera images from command line
+
+ISP data from both of the printer's cameras can be saved directly with `v4l2-ctl`. The following command will save JPG files from the chamber camera stream:
+
+```
+killall ipcam
+v4l2-ctl --device /dev/video20 --set-fmt-video=width=1280,height=720,pixelformat=MJPG
+v4l2-ctl --device /dev/video20 --stream-mmap=3 --stream-count=1 --stream-to /tmp/frame_1.jpg
+```
+
+Nozzle cam captures (use ffmpeg for NV12/YUYV to JPG conversion):
+
+```
+v4l2-ctl --device /dev/video13 --set-fmt-video=width=640,height=480,pixelformat=YUYV
+v4l2-ctl --device /dev/video13 --stream-mmap=3 --stream-count=1 --stream-to=/tmp/capture.raw
+```
+
 
 # Viewing LiDAR camera images
 
 A much simpler method to view your printer's toolhead camera still captures is to edit your "home" background image settings so that it displays one of the .jpg files in /userdata/log/cam/capture/. The printer updates these .jpg files after every LiDAR calibration, and these files are in several categories: reference images, mask of horizontal laser, mask of vertical laser.
 
-To enable this on your device, open `/config/screen/printer.json` and add the following keys to your file:
+To enable this on your device, open up SSH and use the X1Plus settings CLI to change your background images:
 
-`"cfw_print_image": "/userdata/log/cam/capture/lightline_15.jpg",`
+`x1plus settings set homescreen.image /userdata/log/cam/capture/lightline_15.jpg`
 
-`"cfw_home_image": "/userdata/log/cam/capture/calib_14.jpg",`
+`x1plus settings set homescreen.image.printing /userdata/log/cam/capture/calib_14.jpg`
 
-This is what this looks like on the X1 Carbon, with both of these keys saved to printer.json*:
+
+This is what this looks like on the X1 Carbon, with both of these keys saved in settings*:
 
 <img src="images/318655808-97c5665f-342c-472b-8a8d-5640a51ffb43.png" width=45%>
 <img src="images/318675893-fd1126f5-5641-4d8d-91eb-e55b093ec80a.png" width=45%>
@@ -41,4 +59,5 @@ This is what this looks like on the X1 Carbon, with both of these keys saved to 
 Home image: calib_14.jpg; Print image: lightline_15.jpg
 
 
-*Note: after saving printer.json, you will need to reboot or restart the screen service before images will refresh.
+*Note: to reset these images to their defaults, enter the following command:
+`x1plus settings set homescreen.image`
