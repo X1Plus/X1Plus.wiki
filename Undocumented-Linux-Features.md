@@ -60,4 +60,4 @@ Home image: calib_14.jpg; Print image: lightline_15.jpg
 
 
 *Note: to reset these images to their defaults, enter the following command:
-`x1plus settings set homescreen.image`
+`x1plus settings set homescreen.image null`
