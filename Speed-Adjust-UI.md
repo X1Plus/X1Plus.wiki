@@ -62,7 +62,7 @@ Below are the parameters for each of Bambu's speed profiles obtained from log da
 |:------:|:-------------:|:------------------:|:--------------------:|:-------------:|
 | Silent |       50      |          2         |          0.3         |      0.7      |
 | Normal |      100      |          1         |           1          |       1       |
-|  Sport |      125      |         0.8        |          1.4         |      1.4      |
+|  Sport |      124      |         0.8        |          1.4         |      1.4      |
 |  Luda  |      166      |         0.6        |          1.6         |       2       |
 
 <img width="400" alt="image" src="images/367660933-44748ee8-53ed-481e-83f2-6eadad841b21.png">
