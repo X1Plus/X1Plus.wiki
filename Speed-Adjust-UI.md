@@ -1,18 +1,20 @@
 # X1Plus Print Speed Adjustment UI
 
-<img width="648" alt="image" src="images/367859645-30900ff9-4f34-41d5-a092-6a7711c138f0.png">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/9d4fa77b-f190-44ab-8c8d-85a9a455d857">
 
-a. Current speed
+A. Current speed
 
-b. Print time estimate (for the selected value)
+B. Selected speed
 
-c. Acceleration magnitude constant (M204.2)
+C. Print time estimate (for the selected speed)
 
-d. Feed rate constant (M220)
+D. Interpolated/extrapolated parameters: acceleration magnitude (M204.2), feed rate (M220), and time remaining (M73.2)
 
-e. Time remaining constant (M73.2)
+E. Toggle step size of the dial (2 or 10%)
 
-f. Toggle step size of the dial (2 or 10%)
+F. Apply the selected speed
+
+G. Return to the OEM speed adjust UI
 
 ## Background
 
