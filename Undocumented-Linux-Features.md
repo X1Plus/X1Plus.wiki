@@ -13,7 +13,7 @@ Executing the script located at `/usr/bin/camera_debug.sh` enables real-time vie
 
 Currently, this feature may not seem very useful. However, it holds potential for creating interesting timelapses or videos in the future.
 
-<img src="images/edba89d9-1e97-4b5e-84c3-eb8ee23e88bf.jpg" width=60%>
+<img src="images/edba89d9-1e97-4b5e-84c3-eb8ee23e88bf.jpg" width=30%>
 
 ## Screen service restart
 
