@@ -21,12 +21,24 @@ If your screen service needs a restart, you may use this command from the SSH co
 
 It is still recommended to reboot your printer after running those scripts to ensure that all scripts are launched in the order they are intended.
 
-# Capturing camera images from command line
+## Adjusting chamber camera exposure
+
+The exposure levels of the chamber camera can be adjusted with the following commands:
+
+1. Disable autoexposure:
+`v4l2-ctl --device /dev/video20 --set-ctrl exposure_auto=1`
+
+2. Set exposure:
+`v4l2-ctl --device /dev/video20 --set-ctrl exposure_absolute=5000`
+
+3. Enable autoexposure:
+`v4l2-ctl --device /dev/video20 --set-ctrl exposure_auto=3`
+
+## Capturing camera images from command line
 
 ISP data from both of the printer's cameras can be saved directly with `v4l2-ctl`. The following command will save JPG files from the chamber camera stream:
 
 ```
-killall ipcam
 v4l2-ctl --device /dev/video20 --set-fmt-video=width=1280,height=720,pixelformat=MJPG
 v4l2-ctl --device /dev/video20 --stream-mmap=3 --stream-count=1 --stream-to /tmp/frame_1.jpg
 ```
@@ -39,7 +51,7 @@ v4l2-ctl --device /dev/video13 --stream-mmap=3 --stream-count=1 --stream-to=/tmp
 ```
 
 
-# Viewing LiDAR camera images
+## Viewing LiDAR camera images
 
 A much simpler method to view your printer's toolhead camera still captures is to edit your "home" background image settings so that it displays one of the .jpg files in /userdata/log/cam/capture/. The printer updates these .jpg files after every LiDAR calibration, and these files are in several categories: reference images, mask of horizontal laser, mask of vertical laser.
 
