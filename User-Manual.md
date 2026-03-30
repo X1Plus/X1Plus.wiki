@@ -87,6 +87,14 @@ The screen lock provides a low-security anti-tamper option for curious hands, pu
 This screen, introduced in X1Plus 2.0, provides configuration for your printer's local network features including SSH, RTSP, and VNC. 
 - LAN Access code: an 8 character alphanumeric code for connecting the X1 with the slicer in LAN mode. This is also the password for local MQTT.
 - RTSP server: enable/disable LAN only live view mode
+
+  Here is the syntax to access the stream from applications like OBS Studio
+
+  `rtsps://bblp:<access_code>@<ip>:322/streaming/live/1`
+
+  In OBS Studio, select "Media"
+  untick "local file"
+  paste the above into the "Input" box.
 - VNC server: enable/disable VNC server. This feature allows you to remotely access and control your X1 from a VNC client running on another device.
 - SSH server: enable/disable SSH. The SSH server allows you to get a root shell on your printer.  Be very careful when connected to your printer over SSH, and do not enter commands into a root console unless you are absolutely certain of what you are doing: a root console provides access with which it is possible to irreparably damage your AP board!
 <img width="500" alt="image" src="https://github.com/X1Plus/X1Plus/assets/149451641/1a2afcad-d168-45e9-82b7-f6c7644d7fb9">
